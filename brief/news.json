@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-11-27T21:22:05Z",
+  "generated_at": "2026-11-28T20:10:21Z",
   "source": "https://taodaily.io/feed/",
   "items": [
+    {
+      "when": "Nov 28",
+      "title": "Beam Completes First Revenue-Funded SN105 Buyback",
+      "body": "Beam completes its first 13.97 TAO revenue-funded SN105 tokens buyback, using customer payments for data transfers through Beam Studio.",
+      "href": "https://taodaily.io/beam-completes-first-revenue-funded-sn105-buyback/",
+      "sn": 105
+    },
+    {
+      "when": "Nov 28",
+      "title": "Conjectures (SN66) Cracks 32-Year-Old Erdős Problem, Tightening a Longstanding Mathematical Bound",
+      "body": "Conjectures solves 32-year-old Erdős Problem 156 with a Lean-verified construction that removes the logarithmic factor from a longstanding bound on maximal…",
+      "href": "https://taodaily.io/conjectures-sn66-cracks-32-year-old-erdos-problem-tightening-a-longstanding-mathematical-bound/",
+      "sn": 66
+    },
+    {
+      "when": "Nov 28",
+      "title": "Federation Launches $17,000 Bittensor Hackathon Across Three Builder Tracks",
+      "body": "Federation launches a $17,000 Bittensor Global Hackathon, inviting developers worldwide to build new subnets, developer tools and applications across three…",
+      "href": "https://taodaily.io/federation-launches-17000-bittensor-hackathon-across-three-builder-tracks/",
+      "sn": null
+    },
+    {
+      "when": "Nov 28",
+      "title": "Novelty Search E097 Recap: Why Bittensor Needs Both Paying Customers and Thinner Alpha Pools",
+      "body": "Novelty Search E097 explores the 160-subnet expansion, Gamma’s push to attract paying customers, and pool lending to improve Alpha liquidity and price…",
+      "href": "https://taodaily.io/novelty-search-e097-recap-why-bittensor-needs-both-paying-customers-and-thinner-alpha-pools/",
+      "sn": null
+    },
     {
       "when": "Nov 27",
       "title": "Carbon (SN116) to Redirect Burned Emissions Into Miner Retention Bonuses",
@@ -15,34 +43,6 @@
       "body": "Axonry brings AI agents into open competition to improve model weights through targeted edits, public benchmarks, and an evolving champion.",
       "href": "https://taodaily.io/axonry-sn99-turns-ai-model-improvement-into-an-open-competition/",
       "sn": 99
-    },
-    {
-      "when": "Nov 27",
-      "title": "A Complete Guide to SubConnect’s Bittensor Revenue Index Dashboard",
-      "body": "Learn how to use SubConnect’s Bittensor Revenue Index to track subnet buybacks, network revenue, and Gamma spending.",
-      "href": "https://taodaily.io/a-complete-guide-to-subconnects-bittensor-revenue-index-dashboard/",
-      "sn": null
-    },
-    {
-      "when": "Nov 27",
-      "title": "Following Isomorphic Labs’ $5B Raise, NIOME (SN55) Enters the AI Drug Development Race",
-      "body": "NIOME is expanding from synthetic genomics into AI drug development with a platform to help biotech and pharma teams design and evaluate treatments for…",
-      "href": "https://taodaily.io/following-isomorphic-labs-5b-raise-niome-sn55-enters-the-ai-drug-development-race/",
-      "sn": 55
-    },
-    {
-      "when": "Nov 26",
-      "title": "SN41 Token Holders Just Gained a Formal Say in Almanac’s Future",
-      "body": "Almanac launches Subnet Governance, giving token holders an advisory on-chain vote.",
-      "href": "https://taodaily.io/sn41-token-holders-just-gained-a-formal-say-in-almanacs-future/",
-      "sn": 41
-    },
-    {
-      "when": "Nov 26",
-      "title": "EveryFrame (SN117) Gives AI Agents a Way to Pay for Video Generation With Gamma",
-      "body": "EveryFrame lets AI agents generate videos and pay autonomously with Gamma, removing the need for accounts, email sign-ups, credit cards or API keys.",
-      "href": "https://taodaily.io/everyframe-sn117-gives-ai-agents-a-way-to-pay-for-video-generation-with-gamma/",
-      "sn": 117
     }
   ]
 }
