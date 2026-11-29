@@ -1,7 +1,28 @@
 {
-  "generated_at": "2026-11-28T20:10:21Z",
+  "generated_at": "2026-11-29T20:36:26Z",
   "source": "https://taodaily.io/feed/",
   "items": [
+    {
+      "when": "Nov 29",
+      "title": "Cathedral (SN94) Is Building Cheap Private Computers for AI Agents",
+      "body": "Cathedral gives AI agents low-cost private computers to run code, train and test models, with signed receipts that prove what happened inside each environment.",
+      "href": "https://taodaily.io/cathedral-sn94-is-building-cheap-private-computers-for-ai-agents/",
+      "sn": 94
+    },
+    {
+      "when": "Nov 29",
+      "title": "Bittensor Just Shipped Its Own Grok. It’s Called Bitts.",
+      "body": "Meet Bitts, a personal AI team powered by 18 Bittensor subnets. Explore its capabilities, pricing, privacy features, and how it simplifies everyday tasks.",
+      "href": "https://taodaily.io/bittensor-just-shipped-its-own-grok-its-called-bitts/",
+      "sn": null
+    },
+    {
+      "when": "Nov 29",
+      "title": "Why Microtensor (SN129) Chose Verified Small Models Over Frontier AI",
+      "body": "Microtensor brings verified small language models to Bittensor, using decentralised competitions to reward model performance and build a marketplace for…",
+      "href": "https://taodaily.io/why-microtensor-sn129-chose-verified-small-models-over-frontier-ai/",
+      "sn": 129
+    },
     {
       "when": "Nov 28",
       "title": "Beam Completes First Revenue-Funded SN105 Buyback",
@@ -22,27 +43,6 @@
       "body": "Federation launches a $17,000 Bittensor Global Hackathon, inviting developers worldwide to build new subnets, developer tools and applications across three…",
       "href": "https://taodaily.io/federation-launches-17000-bittensor-hackathon-across-three-builder-tracks/",
       "sn": null
-    },
-    {
-      "when": "Nov 28",
-      "title": "Novelty Search E097 Recap: Why Bittensor Needs Both Paying Customers and Thinner Alpha Pools",
-      "body": "Novelty Search E097 explores the 160-subnet expansion, Gamma’s push to attract paying customers, and pool lending to improve Alpha liquidity and price…",
-      "href": "https://taodaily.io/novelty-search-e097-recap-why-bittensor-needs-both-paying-customers-and-thinner-alpha-pools/",
-      "sn": null
-    },
-    {
-      "when": "Nov 27",
-      "title": "Carbon (SN116) to Redirect Burned Emissions Into Miner Retention Bonuses",
-      "body": "Carbon will redirect miner emissions once earmarked for burn to reward Challenge winners who hold their earned Alpha and fund a community-governed treasury.",
-      "href": "https://taodaily.io/carbon-sn116-to-redirect-burned-emissions-into-miner-retention-bonuses/",
-      "sn": 116
-    },
-    {
-      "when": "Nov 27",
-      "title": "Axonry (SN99) Turns AI Model Improvement Into an Open Competition",
-      "body": "Axonry brings AI agents into open competition to improve model weights through targeted edits, public benchmarks, and an evolving champion.",
-      "href": "https://taodaily.io/axonry-sn99-turns-ai-model-improvement-into-an-open-competition/",
-      "sn": 99
     }
   ]
 }
