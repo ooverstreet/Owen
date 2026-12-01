@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-11-29T20:36:26Z",
+  "generated_at": "2026-12-01T02:17:19Z",
   "source": "https://taodaily.io/feed/",
   "items": [
+    {
+      "when": "Nov 30",
+      "title": "How MVTRX (SN79) Is Using SoAIM to Build Smarter AI Traders",
+      "body": "MVTRX (SN79) uses SoAIM and 256 simulated order books to evaluate AI trading agents, uncover trading patterns and improve decision-making.",
+      "href": "https://taodaily.io/how-mvtrx-sn79-is-using-soaim-to-build-smarter-ai-traders/",
+      "sn": 79
+    },
+    {
+      "when": "Nov 30",
+      "title": "SOMA Is Out, Bitts Is In: Unpacking the New On-Chain Move for SN114",
+      "body": "SN114 has rebranded from SOMA to Bitts, updating its on-chain name and social handles to align with the AI agent platform's identity.",
+      "href": "https://taodaily.io/soma-is-out-bitts-is-in-unpacking-the-new-on-chain-move-for-sn114/",
+      "sn": 114
+    },
     {
       "when": "Nov 29",
       "title": "Cathedral (SN94) Is Building Cheap Private Computers for AI Agents",
@@ -29,20 +43,6 @@
       "body": "Beam completes its first 13.97 TAO revenue-funded SN105 tokens buyback, using customer payments for data transfers through Beam Studio.",
       "href": "https://taodaily.io/beam-completes-first-revenue-funded-sn105-buyback/",
       "sn": 105
-    },
-    {
-      "when": "Nov 28",
-      "title": "Conjectures (SN66) Cracks 32-Year-Old Erdős Problem, Tightening a Longstanding Mathematical Bound",
-      "body": "Conjectures solves 32-year-old Erdős Problem 156 with a Lean-verified construction that removes the logarithmic factor from a longstanding bound on maximal…",
-      "href": "https://taodaily.io/conjectures-sn66-cracks-32-year-old-erdos-problem-tightening-a-longstanding-mathematical-bound/",
-      "sn": 66
-    },
-    {
-      "when": "Nov 28",
-      "title": "Federation Launches $17,000 Bittensor Hackathon Across Three Builder Tracks",
-      "body": "Federation launches a $17,000 Bittensor Global Hackathon, inviting developers worldwide to build new subnets, developer tools and applications across three…",
-      "href": "https://taodaily.io/federation-launches-17000-bittensor-hackathon-across-three-builder-tracks/",
-      "sn": null
     }
   ]
 }
