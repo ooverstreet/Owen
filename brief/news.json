@@ -1,48 +1,48 @@
 {
-  "generated_at": "2026-12-01T02:17:19Z",
+  "generated_at": "2026-12-02T10:56:57Z",
   "source": "https://taodaily.io/feed/",
   "items": [
+    {
+      "when": "Dec 1",
+      "title": "I Used AskLinus, and It Changed How I See Bittensor",
+      "body": "TAO Synergies went from holding TAO to building on it. AskLinus shows how far Bittensor has come, and you don't need a single TAO to try it.",
+      "href": "https://taodaily.io/i-used-asklinus-and-it-changed-how-i-see-bittensor/",
+      "sn": null
+    },
+    {
+      "when": "Dec 1",
+      "title": "NameTensor 2.0 Turns .tao Names Into Tradable On-Chain Identities",
+      "body": "NameTensor 2.0 introduces a redesigned identity experience, name trading, direct swaps, and open APIs, making .tao identities more useful across Bittensor.",
+      "href": "https://taodaily.io/nametensor-2-0-turns-tao-names-into-tradable-on-chain-identities/",
+      "sn": null
+    },
+    {
+      "when": "Dec 1",
+      "title": "Chutes Breaks Its Silence on Burns, Locks and Leadership.",
+      "body": "Subnet 64 finally answered the questions holders have been asking since August. The answers are mostly good.",
+      "href": "https://taodaily.io/chutes-breaks-its-silence-on-burns-locks-and-leadership/",
+      "sn": null
+    },
+    {
+      "when": "Dec 1",
+      "title": "Robots Know How to Move, Now Attune (SN58) Is Paying You to Teach Them What to Do",
+      "body": "Discover how Attune uses paid video recordings, open competitions and robotic AI models to teach robots real world skills and make robotic intelligence…",
+      "href": "https://taodaily.io/robots-know-how-to-move-now-attune-sn58-is-paying-you-to-teach-them-what-to-do/",
+      "sn": 58
+    },
+    {
+      "when": "Dec 1",
+      "title": "How a Six-Year Crypto Enthusiast Got TAO-Pilled in Days",
+      "body": "A six-year crypto enthusiast discovers Bittensor’s unique economics, from subnet-driven TAO value and competitive mining to the market incentives powering…",
+      "href": "https://taodaily.io/how-a-six-year-crypto-enthusiast-got-tao-pilled-in-days/",
+      "sn": null
+    },
     {
       "when": "Nov 30",
       "title": "How MVTRX (SN79) Is Using SoAIM to Build Smarter AI Traders",
       "body": "MVTRX (SN79) uses SoAIM and 256 simulated order books to evaluate AI trading agents, uncover trading patterns and improve decision-making.",
       "href": "https://taodaily.io/how-mvtrx-sn79-is-using-soaim-to-build-smarter-ai-traders/",
       "sn": 79
-    },
-    {
-      "when": "Nov 30",
-      "title": "SOMA Is Out, Bitts Is In: Unpacking the New On-Chain Move for SN114",
-      "body": "SN114 has rebranded from SOMA to Bitts, updating its on-chain name and social handles to align with the AI agent platform's identity.",
-      "href": "https://taodaily.io/soma-is-out-bitts-is-in-unpacking-the-new-on-chain-move-for-sn114/",
-      "sn": 114
-    },
-    {
-      "when": "Nov 29",
-      "title": "Cathedral (SN94) Is Building Cheap Private Computers for AI Agents",
-      "body": "Cathedral gives AI agents low-cost private computers to run code, train and test models, with signed receipts that prove what happened inside each environment.",
-      "href": "https://taodaily.io/cathedral-sn94-is-building-cheap-private-computers-for-ai-agents/",
-      "sn": 94
-    },
-    {
-      "when": "Nov 29",
-      "title": "Bittensor Just Shipped Its Own Grok. It’s Called Bitts.",
-      "body": "Meet Bitts, a personal AI team powered by 18 Bittensor subnets. Explore its capabilities, pricing, privacy features, and how it simplifies everyday tasks.",
-      "href": "https://taodaily.io/bittensor-just-shipped-its-own-grok-its-called-bitts/",
-      "sn": null
-    },
-    {
-      "when": "Nov 29",
-      "title": "Why Microtensor (SN129) Chose Verified Small Models Over Frontier AI",
-      "body": "Microtensor brings verified small language models to Bittensor, using decentralised competitions to reward model performance and build a marketplace for…",
-      "href": "https://taodaily.io/why-microtensor-sn129-chose-verified-small-models-over-frontier-ai/",
-      "sn": 129
-    },
-    {
-      "when": "Nov 28",
-      "title": "Beam Completes First Revenue-Funded SN105 Buyback",
-      "body": "Beam completes its first 13.97 TAO revenue-funded SN105 tokens buyback, using customer payments for data transfers through Beam Studio.",
-      "href": "https://taodaily.io/beam-completes-first-revenue-funded-sn105-buyback/",
-      "sn": 105
     }
   ]
 }
