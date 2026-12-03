@@ -1,48 +1,48 @@
 {
-  "generated_at": "2026-12-02T10:56:57Z",
+  "generated_at": "2026-12-03T15:05:18Z",
   "source": "https://taodaily.io/feed/",
   "items": [
     {
-      "when": "Dec 1",
-      "title": "I Used AskLinus, and It Changed How I See Bittensor",
-      "body": "TAO Synergies went from holding TAO to building on it. AskLinus shows how far Bittensor has come, and you don't need a single TAO to try it.",
-      "href": "https://taodaily.io/i-used-asklinus-and-it-changed-how-i-see-bittensor/",
+      "when": "Dec 3",
+      "title": "Engy (SN53) Undercuts Amazon, Serving Ergo 35% Cheaper Within 24 Hours of Launch",
+      "body": "Engy (SN53) now serves Amazon Ergo on Bittensor at about 35% below Bedrock rates, with verified inference for developers building coding tools and AI agents.",
+      "href": "https://taodaily.io/engy-sn53-undercuts-amazon-serving-ergo-35-cheaper-within-24-hours-of-launch/",
+      "sn": 53
+    },
+    {
+      "when": "Dec 3",
+      "title": "Leadpoet Selected for Apollo Accelerator Cohort 2 to Advance Foundation Sales Models",
+      "body": "Leadpoet (SN71) joins Apollo Accelerator Cohort 2, selected among 10 startups from 1,200+ applicants to advance AI foundation models for sales.",
+      "href": "https://taodaily.io/leadpoet-selected-for-apollo-accelerator-cohort-2-to-advance-foundation-sales-models/",
+      "sn": 71
+    },
+    {
+      "when": "Dec 2",
+      "title": "NEAR vs Bittensor: Which Could Outperform This Cycle?",
+      "body": "Bittensor and NEAR are taking different paths into the crypto AI boom. Explore their technologies, revenue models, tokenomics and approaches to the agentic…",
+      "href": "https://taodaily.io/near-vs-bittensor-which-could-outperform-this-cycle/",
       "sn": null
     },
     {
-      "when": "Dec 1",
-      "title": "NameTensor 2.0 Turns .tao Names Into Tradable On-Chain Identities",
-      "body": "NameTensor 2.0 introduces a redesigned identity experience, name trading, direct swaps, and open APIs, making .tao identities more useful across Bittensor.",
-      "href": "https://taodaily.io/nametensor-2-0-turns-tao-names-into-tradable-on-chain-identities/",
+      "when": "Dec 2",
+      "title": "MS Computer (SN24) Brings Missy, a Personal AI Assistant, Into Your Workspace",
+      "body": "MS Computer (SN24) introduces Missy, a personal AI assistant coming to its workspace, with flexible model access through personal API keys or SayGM's model…",
+      "href": "https://taodaily.io/ms-computer-sn24-brings-missy-a-personal-ai-assistant-into-your-workspace/",
+      "sn": 24
+    },
+    {
+      "when": "Dec 2",
+      "title": "Bittensor Does Not Need Celebrity Endorsements to Succeed",
+      "body": "Bittensor does not need celebrity endorsements to succeed. Its future depends on subnet utility, real world services, paying customers, and sustainable…",
+      "href": "https://taodaily.io/bittensor-does-not-need-celebrity-endorsements-to-succeed/",
       "sn": null
     },
     {
-      "when": "Dec 1",
-      "title": "Chutes Breaks Its Silence on Burns, Locks and Leadership.",
-      "body": "Subnet 64 finally answered the questions holders have been asking since August. The answers are mostly good.",
-      "href": "https://taodaily.io/chutes-breaks-its-silence-on-burns-locks-and-leadership/",
-      "sn": null
-    },
-    {
-      "when": "Dec 1",
-      "title": "Robots Know How to Move, Now Attune (SN58) Is Paying You to Teach Them What to Do",
-      "body": "Discover how Attune uses paid video recordings, open competitions and robotic AI models to teach robots real world skills and make robotic intelligence…",
-      "href": "https://taodaily.io/robots-know-how-to-move-now-attune-sn58-is-paying-you-to-teach-them-what-to-do/",
-      "sn": 58
-    },
-    {
-      "when": "Dec 1",
-      "title": "How a Six-Year Crypto Enthusiast Got TAO-Pilled in Days",
-      "body": "A six-year crypto enthusiast discovers Bittensor’s unique economics, from subnet-driven TAO value and competitive mining to the market incentives powering…",
-      "href": "https://taodaily.io/how-a-six-year-crypto-enthusiast-got-tao-pilled-in-days/",
-      "sn": null
-    },
-    {
-      "when": "Nov 30",
-      "title": "How MVTRX (SN79) Is Using SoAIM to Build Smarter AI Traders",
-      "body": "MVTRX (SN79) uses SoAIM and 256 simulated order books to evaluate AI trading agents, uncover trading patterns and improve decision-making.",
-      "href": "https://taodaily.io/how-mvtrx-sn79-is-using-soaim-to-build-smarter-ai-traders/",
-      "sn": 79
+      "when": "Dec 2",
+      "title": "Chutes (SN64) Is Now Built Into Kilo Code, Bringing Decentralized AI Inference to Developers",
+      "body": "Chutes is now a native Kilo Code provider, giving developers direct access to open-source AI models, private inference, and pay-as-you-go compute.",
+      "href": "https://taodaily.io/chutes-sn64-is-now-built-into-kilo-code-bringing-decentralized-ai-inference-to-developers/",
+      "sn": 64
     }
   ]
 }
