@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-12-03T15:05:18Z",
+  "generated_at": "2026-12-04T09:56:19Z",
   "source": "https://taodaily.io/feed/",
   "items": [
+    {
+      "when": "Dec 4",
+      "title": "SN92’s REAX 1.4 Tops Hugging Face Decision Index, Beating Reference Model",
+      "body": "REAX 1.4 (SN92) tops the Hugging Face Decision Index with a score of 74.8, showcasing Bittensor’s ability to produce competitive AI models through…",
+      "href": "https://taodaily.io/sn92s-reax-1-4-tops-hugging-face-decision-index-beating-reference-model/",
+      "sn": 92
+    },
+    {
+      "when": "Dec 3",
+      "title": "Horde (SN12) Is Building Two AI Powerhouses Under One Alpha",
+      "body": "Explore how Horde unites ComputeHorde’s decentralised compute and FactoryHorde’s AI software factories through one alpha token and shared infrastructure.",
+      "href": "https://taodaily.io/horde-sn12-is-building-two-ai-powerhouses-under-one-alpha/",
+      "sn": 12
+    },
+    {
+      "when": "Dec 3",
+      "title": "How Claims (SN111) Is Turning Buried Research Into $100M Drug-Discovery Breakthroughs",
+      "body": "Claims (SN111) turns scientific research into structured evidence to help AI predict clinical trial outcomes earlier, reduce drug development failures and…",
+      "href": "https://taodaily.io/how-claims-sn111-is-turning-buried-research-into-100m-drug-discovery-breakthroughs/",
+      "sn": 111
+    },
+    {
+      "when": "Dec 3",
+      "title": "AskLinus Puts 6 TAO Up for Grabs in Its Website Builder Challenge",
+      "body": "AskLinus is challenging Bittensor creators to build and publish websites with a one-sentence prompt, with 6 TAO in prizes for the three best entries.",
+      "href": "https://taodaily.io/asklinus-puts-6-tao-up-for-grabs-in-its-website-builder-challenge/",
+      "sn": null
+    },
     {
       "when": "Dec 3",
       "title": "Engy (SN53) Undercuts Amazon, Serving Ergo 35% Cheaper Within 24 Hours of Launch",
@@ -15,34 +43,6 @@
       "body": "Leadpoet (SN71) joins Apollo Accelerator Cohort 2, selected among 10 startups from 1,200+ applicants to advance AI foundation models for sales.",
       "href": "https://taodaily.io/leadpoet-selected-for-apollo-accelerator-cohort-2-to-advance-foundation-sales-models/",
       "sn": 71
-    },
-    {
-      "when": "Dec 2",
-      "title": "NEAR vs Bittensor: Which Could Outperform This Cycle?",
-      "body": "Bittensor and NEAR are taking different paths into the crypto AI boom. Explore their technologies, revenue models, tokenomics and approaches to the agentic…",
-      "href": "https://taodaily.io/near-vs-bittensor-which-could-outperform-this-cycle/",
-      "sn": null
-    },
-    {
-      "when": "Dec 2",
-      "title": "MS Computer (SN24) Brings Missy, a Personal AI Assistant, Into Your Workspace",
-      "body": "MS Computer (SN24) introduces Missy, a personal AI assistant coming to its workspace, with flexible model access through personal API keys or SayGM's model…",
-      "href": "https://taodaily.io/ms-computer-sn24-brings-missy-a-personal-ai-assistant-into-your-workspace/",
-      "sn": 24
-    },
-    {
-      "when": "Dec 2",
-      "title": "Bittensor Does Not Need Celebrity Endorsements to Succeed",
-      "body": "Bittensor does not need celebrity endorsements to succeed. Its future depends on subnet utility, real world services, paying customers, and sustainable…",
-      "href": "https://taodaily.io/bittensor-does-not-need-celebrity-endorsements-to-succeed/",
-      "sn": null
-    },
-    {
-      "when": "Dec 2",
-      "title": "Chutes (SN64) Is Now Built Into Kilo Code, Bringing Decentralized AI Inference to Developers",
-      "body": "Chutes is now a native Kilo Code provider, giving developers direct access to open-source AI models, private inference, and pay-as-you-go compute.",
-      "href": "https://taodaily.io/chutes-sn64-is-now-built-into-kilo-code-bringing-decentralized-ai-inference-to-developers/",
-      "sn": 64
     }
   ]
 }
