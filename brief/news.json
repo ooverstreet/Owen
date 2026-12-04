@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-04T09:56:19Z",
+  "generated_at": "2026-12-04T20:54:29Z",
   "source": "https://taodaily.io/feed/",
   "items": [
+    {
+      "when": "Dec 4",
+      "title": "TPN (SN65) Expands TPN Bench to Measure How Quantized Models Handle Tools and Long Context",
+      "body": "TPN (SN65) adds seven benchmarks to TPN Bench, expanding how developers test quantized AI models for tool calling, long context, mathematics and real world…",
+      "href": "https://taodaily.io/tpn-sn65-expands-tpn-bench-to-measure-how-quantized-models-handle-tools-and-long-context/",
+      "sn": 65
+    },
+    {
+      "when": "Dec 4",
+      "title": "Yanez (SN54)’s Keyless BioWallet Is Live to Replace Seed Phrases for Good",
+      "body": "Yanez BioWallet is live. Learn how to set up the keyless crypto wallet, approve transactions with face scans, manage devices, configure recovery and use AI…",
+      "href": "https://taodaily.io/yanez-sn54s-keyless-biowallet-is-live-to-replace-seed-phrases-for-good/",
+      "sn": 54
+    },
     {
       "when": "Dec 4",
       "title": "SN92’s REAX 1.4 Tops Hugging Face Decision Index, Beating Reference Model",
@@ -29,20 +43,6 @@
       "body": "AskLinus is challenging Bittensor creators to build and publish websites with a one-sentence prompt, with 6 TAO in prizes for the three best entries.",
       "href": "https://taodaily.io/asklinus-puts-6-tao-up-for-grabs-in-its-website-builder-challenge/",
       "sn": null
-    },
-    {
-      "when": "Dec 3",
-      "title": "Engy (SN53) Undercuts Amazon, Serving Ergo 35% Cheaper Within 24 Hours of Launch",
-      "body": "Engy (SN53) now serves Amazon Ergo on Bittensor at about 35% below Bedrock rates, with verified inference for developers building coding tools and AI agents.",
-      "href": "https://taodaily.io/engy-sn53-undercuts-amazon-serving-ergo-35-cheaper-within-24-hours-of-launch/",
-      "sn": 53
-    },
-    {
-      "when": "Dec 3",
-      "title": "Leadpoet Selected for Apollo Accelerator Cohort 2 to Advance Foundation Sales Models",
-      "body": "Leadpoet (SN71) joins Apollo Accelerator Cohort 2, selected among 10 startups from 1,200+ applicants to advance AI foundation models for sales.",
-      "href": "https://taodaily.io/leadpoet-selected-for-apollo-accelerator-cohort-2-to-advance-foundation-sales-models/",
-      "sn": 71
     }
   ]
 }
