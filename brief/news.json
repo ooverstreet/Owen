@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-12-04T20:54:29Z",
+  "generated_at": "2026-12-05T20:34:30Z",
   "source": "https://taodaily.io/feed/",
   "items": [
+    {
+      "when": "Dec 5",
+      "title": "Bittensor Prepares for Quantum Threats While Three Platforms Hide Subnet Complexity Behind AI Agents",
+      "body": "Bittensor prepares for quantum threats while yuBot, Bitts and DeBot simplify access to decentralized subnet services through AI agents for consumers,…",
+      "href": "https://taodaily.io/bittensor-prepares-for-quantum-threats-while-three-platforms-hide-subnet-complexity-behind-ai-agents/",
+      "sn": null
+    },
+    {
+      "when": "Dec 5",
+      "title": "EveryFrame (SN117) Adds FLUX 3.1, Making Consistent AI Image Creation Easier and Cheaper",
+      "body": "Creating an AI image with several specific subjects can be frustrating, especially when every character, person or product needs to look exactly like its…",
+      "href": "https://taodaily.io/everyframe-sn117-adds-flux-3-1-making-consistent-ai-image-creation-easier-and-cheaper/",
+      "sn": 117
+    },
+    {
+      "when": "Dec 5",
+      "title": "Amazon’s New 1.1 Trillion-Parameter Model Is Now Live on Chutes, With TEE Privacy",
+      "body": "Chutes (SN64) has added Amazon Ergo to its model lineup, giving developers access to a trillion-parameter coding model with TEE protection, competitive…",
+      "href": "https://taodaily.io/amazons-new-1-1-trillion-parameter-model-is-now-live-on-chutes-with-tee-privacy/",
+      "sn": 64
+    },
+    {
+      "when": "Dec 4",
+      "title": "Engy (SN53) Is Turning Idle GPUs Into the World’s Cheapest Full-Weight Inference",
+      "body": "In a conversation with Mark Jeffrey, Engy’s Ning discusses its inference model, rapid growth, GPU supply challenges, agent payments and plans for expansion.",
+      "href": "https://taodaily.io/engy-sn53-is-turning-idle-gpus-into-the-worlds-cheapest-full-weight-inference/",
+      "sn": 53
+    },
     {
       "when": "Dec 4",
       "title": "TPN (SN65) Expands TPN Bench to Measure How Quantized Models Handle Tools and Long Context",
@@ -15,34 +43,6 @@
       "body": "Yanez BioWallet is live. Learn how to set up the keyless crypto wallet, approve transactions with face scans, manage devices, configure recovery and use AI…",
       "href": "https://taodaily.io/yanez-sn54s-keyless-biowallet-is-live-to-replace-seed-phrases-for-good/",
       "sn": 54
-    },
-    {
-      "when": "Dec 4",
-      "title": "SN92’s REAX 1.4 Tops Hugging Face Decision Index, Beating Reference Model",
-      "body": "REAX 1.4 (SN92) tops the Hugging Face Decision Index with a score of 74.8, showcasing Bittensor’s ability to produce competitive AI models through…",
-      "href": "https://taodaily.io/sn92s-reax-1-4-tops-hugging-face-decision-index-beating-reference-model/",
-      "sn": 92
-    },
-    {
-      "when": "Dec 3",
-      "title": "Horde (SN12) Is Building Two AI Powerhouses Under One Alpha",
-      "body": "Explore how Horde unites ComputeHorde’s decentralised compute and FactoryHorde’s AI software factories through one alpha token and shared infrastructure.",
-      "href": "https://taodaily.io/horde-sn12-is-building-two-ai-powerhouses-under-one-alpha/",
-      "sn": 12
-    },
-    {
-      "when": "Dec 3",
-      "title": "How Claims (SN111) Is Turning Buried Research Into $100M Drug-Discovery Breakthroughs",
-      "body": "Claims (SN111) turns scientific research into structured evidence to help AI predict clinical trial outcomes earlier, reduce drug development failures and…",
-      "href": "https://taodaily.io/how-claims-sn111-is-turning-buried-research-into-100m-drug-discovery-breakthroughs/",
-      "sn": 111
-    },
-    {
-      "when": "Dec 3",
-      "title": "AskLinus Puts 6 TAO Up for Grabs in Its Website Builder Challenge",
-      "body": "AskLinus is challenging Bittensor creators to build and publish websites with a one-sentence prompt, with 6 TAO in prizes for the three best entries.",
-      "href": "https://taodaily.io/asklinus-puts-6-tao-up-for-grabs-in-its-website-builder-challenge/",
-      "sn": null
     }
   ]
 }
