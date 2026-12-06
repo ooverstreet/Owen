@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-05T20:34:30Z",
+  "generated_at": "2026-12-06T20:36:14Z",
   "source": "https://taodaily.io/feed/",
   "items": [
+    {
+      "when": "Dec 6",
+      "title": "Gradients (SN56) Outperformed a PhD Engineer in a Head-to-Head Fine-Tuning Test",
+      "body": "Gradients (SN56) outperformed a PhD engineer in an automated fine-tuning test, achieving a 9.8% reduction in evaluation loss on an English-to-Japanese…",
+      "href": "https://taodaily.io/gradients-sn56-outperformed-a-phd-engineer-in-a-head-to-head-fine-tuning-test/",
+      "sn": 56
+    },
+    {
+      "when": "Dec 6",
+      "title": "How Bittensor Absorbed a $7.5M Hit to Keep Revenue at $70 Million",
+      "body": "Bittensor’s annualized revenue held at $70M in November 2026 as eight new subnets offset a $7.5M adjustment to SubConnect’s Revenue Index, amid changes to…",
+      "href": "https://taodaily.io/how-bittensor-absorbed-a-7-5m-hit-to-keep-revenue-at-70-million/",
+      "sn": null
+    },
     {
       "when": "Dec 5",
       "title": "Bittensor Prepares for Quantum Threats While Three Platforms Hide Subnet Complexity Behind AI Agents",
@@ -29,20 +43,6 @@
       "body": "In a conversation with Mark Jeffrey, Engy’s Ning discusses its inference model, rapid growth, GPU supply challenges, agent payments and plans for expansion.",
       "href": "https://taodaily.io/engy-sn53-is-turning-idle-gpus-into-the-worlds-cheapest-full-weight-inference/",
       "sn": 53
-    },
-    {
-      "when": "Dec 4",
-      "title": "TPN (SN65) Expands TPN Bench to Measure How Quantized Models Handle Tools and Long Context",
-      "body": "TPN (SN65) adds seven benchmarks to TPN Bench, expanding how developers test quantized AI models for tool calling, long context, mathematics and real world…",
-      "href": "https://taodaily.io/tpn-sn65-expands-tpn-bench-to-measure-how-quantized-models-handle-tools-and-long-context/",
-      "sn": 65
-    },
-    {
-      "when": "Dec 4",
-      "title": "Yanez (SN54)’s Keyless BioWallet Is Live to Replace Seed Phrases for Good",
-      "body": "Yanez BioWallet is live. Learn how to set up the keyless crypto wallet, approve transactions with face scans, manage devices, configure recovery and use AI…",
-      "href": "https://taodaily.io/yanez-sn54s-keyless-biowallet-is-live-to-replace-seed-phrases-for-good/",
-      "sn": 54
     }
   ]
 }
