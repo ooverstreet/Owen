@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-12-06T20:36:14Z",
+  "generated_at": "2026-12-08T02:07:30Z",
   "source": "https://taodaily.io/feed/",
   "items": [
+    {
+      "when": "Dec 7",
+      "title": "CoinGecko Added Bittensor To Quantum-Resistant Tier After Mainnet Wallet Upgrade",
+      "body": "CoinGecko added Bittensor to its quantum-resistant category after a mainnet upgrade gave TAO holders three post-quantum wallet options. Network-wide…",
+      "href": "https://taodaily.io/coingecko-added-bittensor-to-quantum-resistant-tier-after-mainnet-wallet-upgrade/",
+      "sn": null
+    },
+    {
+      "when": "Dec 7",
+      "title": "Hire Specialized AI Teammates in One Click on yuBot’s Marketplace",
+      "body": "yuBot launches its AI Marketplace, offering one-click AI teammates and inviting Bittensor subnet owners to integrate their services and reach new users.",
+      "href": "https://taodaily.io/hire-specialized-ai-teammates-in-one-click-on-yubots-marketplace/",
+      "sn": null
+    },
+    {
+      "when": "Dec 7",
+      "title": "Inside the Complete Rebuild That Turned Hippius Hub Into a True Hugging Face Rival",
+      "body": "Hippius Hub’s December 2026 rebuild brings Hugging Face compatibility, distributed storage, and collaboration tools, positioning the Bittensor subnet as an…",
+      "href": "https://taodaily.io/inside-the-complete-rebuild-that-turned-hippius-hub-into-a-true-hugging-face-rival/",
+      "sn": null
+    },
+    {
+      "when": "Dec 7",
+      "title": "Green Compute (SN110) Opens Its Books, Turning Real GPU Revenue Into On-Chain Value",
+      "body": "Green Compute (SN110) is bringing something increasingly important to decentralised compute into public view by offering proof of the infrastructure behind…",
+      "href": "https://taodaily.io/green-compute-sn110-opens-its-books-turning-real-gpu-revenue-into-on-chain-value/",
+      "sn": 110
+    },
     {
       "when": "Dec 6",
       "title": "Gradients (SN56) Outperformed a PhD Engineer in a Head-to-Head Fine-Tuning Test",
@@ -15,34 +43,6 @@
       "body": "Bittensor’s annualized revenue held at $70M in November 2026 as eight new subnets offset a $7.5M adjustment to SubConnect’s Revenue Index, amid changes to…",
       "href": "https://taodaily.io/how-bittensor-absorbed-a-7-5m-hit-to-keep-revenue-at-70-million/",
       "sn": null
-    },
-    {
-      "when": "Dec 5",
-      "title": "Bittensor Prepares for Quantum Threats While Three Platforms Hide Subnet Complexity Behind AI Agents",
-      "body": "Bittensor prepares for quantum threats while yuBot, Bitts and DeBot simplify access to decentralized subnet services through AI agents for consumers,…",
-      "href": "https://taodaily.io/bittensor-prepares-for-quantum-threats-while-three-platforms-hide-subnet-complexity-behind-ai-agents/",
-      "sn": null
-    },
-    {
-      "when": "Dec 5",
-      "title": "EveryFrame (SN117) Adds FLUX 3.1, Making Consistent AI Image Creation Easier and Cheaper",
-      "body": "Creating an AI image with several specific subjects can be frustrating, especially when every character, person or product needs to look exactly like its…",
-      "href": "https://taodaily.io/everyframe-sn117-adds-flux-3-1-making-consistent-ai-image-creation-easier-and-cheaper/",
-      "sn": 117
-    },
-    {
-      "when": "Dec 5",
-      "title": "Amazon’s New 1.1 Trillion-Parameter Model Is Now Live on Chutes, With TEE Privacy",
-      "body": "Chutes (SN64) has added Amazon Ergo to its model lineup, giving developers access to a trillion-parameter coding model with TEE protection, competitive…",
-      "href": "https://taodaily.io/amazons-new-1-1-trillion-parameter-model-is-now-live-on-chutes-with-tee-privacy/",
-      "sn": 64
-    },
-    {
-      "when": "Dec 4",
-      "title": "Engy (SN53) Is Turning Idle GPUs Into the World’s Cheapest Full-Weight Inference",
-      "body": "In a conversation with Mark Jeffrey, Engy’s Ning discusses its inference model, rapid growth, GPU supply challenges, agent payments and plans for expansion.",
-      "href": "https://taodaily.io/engy-sn53-is-turning-idle-gpus-into-the-worlds-cheapest-full-weight-inference/",
-      "sn": 53
     }
   ]
 }
