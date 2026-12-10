@@ -1,47 +1,47 @@
 {
-  "generated_at": "2026-12-08T23:35:37Z",
+  "generated_at": "2026-12-10T03:11:13Z",
   "source": "https://taodaily.io/feed/",
   "items": [
+    {
+      "when": "Dec 9",
+      "title": "PeakMind: TaoDX’s All-in-One Consumer AI App Powered by Bittensor",
+      "body": "Explore PeakMind, TaoDX’s Bittensor-powered AI app for chat, coding, image and video creation, and AI films, bringing services from multiple specialized…",
+      "href": "https://taodaily.io/peakmind-taodxs-all-in-one-consumer-ai-app-powered-by-bittensor/",
+      "sn": null
+    },
+    {
+      "when": "Dec 9",
+      "title": "How Bitts Turns SN114 Into a Gateway for 18 Subnets, With Emissions Now Funding Its Growth",
+      "body": "You no longer need to understand how every subnet works to use what it offers. With Bitts, you can brief a team of AI agents through one interface and let…",
+      "href": "https://taodaily.io/how-bitts-turns-sn114-into-a-gateway-for-18-subnets-with-emissions-now-funding-its-growth/",
+      "sn": 114
+    },
+    {
+      "when": "Dec 9",
+      "title": "Vidaio (SN85) Cuts CCTV Video File Sizes by 85%, Preserves Footage Quality",
+      "body": "Vidaio (SN85) uses AI-powered compression to reduce CCTV video file sizes by 85% while maintaining high visual quality, achieving a VMAF score of 93 out of 100.",
+      "href": "https://taodaily.io/vidaio-sn85-cuts-cctv-video-file-sizes-by-85-preserves-footage-quality/",
+      "sn": 85
+    },
+    {
+      "when": "Dec 9",
+      "title": "Gradients (SN56) Outperforms Human Engineers and Leading AI Fine-Tuning Platforms in Head-to-Head Test",
+      "body": "A general-purpose AI fine-tuning pipeline has beaten both an experienced machine learning engineer and a PhD engineer at a task they were given the freedom…",
+      "href": "https://taodaily.io/gradients-sn56-outperforms-human-engineers-and-leading-ai-fine-tuning-platforms-in-head-to-head-test/",
+      "sn": 56
+    },
+    {
+      "when": "Dec 9",
+      "title": "How Carbon (SN116) Built Holdernomics to Channel Unused Emissions to Long-Term Stakers",
+      "body": "Carbon (SN116) introduces Holdernomics, a Bittensor incentive model that redirects unused emissions into a Loyalty Pool, rewarding long-term alpha stakers…",
+      "href": "https://taodaily.io/how-carbon-sn116-built-holdernomics-to-channel-unused-emissions-to-long-term-stakers/",
+      "sn": 116
+    },
     {
       "when": "Dec 8",
       "title": "Interesting Things to Know About Bittensor Validators, Explained by Crucible Labs’ Eugene Hu",
       "body": "In a recent episode of Down with the Dev by Crucible Labs, Kelly and Sam sat down with Eugene Hu, one of the network’s early contributors and a builder of…",
       "href": "https://taodaily.io/interesting-things-to-know-about-bittensor-validators-explained-by-crucible-labs-eugene-hu/",
-      "sn": null
-    },
-    {
-      "when": "Dec 8",
-      "title": "Teaching Drones to Fly Themselves Is Swarm (SN124)’s Kind of Thing",
-      "body": "Discover how Swarm (SN124) uses Bittensor miners to train autonomous drone pilots, bridge simulation and real-world flight, and explore drone inspection.",
-      "href": "https://taodaily.io/teaching-drones-to-fly-themselves-is-swarm-sn124s-kind-of-thing/",
-      "sn": 124
-    },
-    {
-      "when": "Dec 8",
-      "title": "Inside Kokoah (SN39) Where Trading Performance Earns Real Rewards",
-      "body": "Most trading platforms give users tools to trade, but Kokoah (SN39) is building something more. It combines a non-custodial Hyperliquid trading platform…",
-      "href": "https://taodaily.io/inside-kokoah-sn39-where-trading-performance-earns-real-rewards/",
-      "sn": 39
-    },
-    {
-      "when": "Dec 8",
-      "title": "How Bittensor’s Gamma Turns Burned Alpha Into $1 Credits for Trustless Digital Commodities",
-      "body": "Bittensor’s Gamma turns burned Alpha into $1 credits for GPU rental, AI inference, and storage, creating a trustless payment standard for subnet commodities…",
-      "href": "https://taodaily.io/how-bittensors-gamma-turns-burned-alpha-into-1-credits-for-trustless-digital-commodities/",
-      "sn": null
-    },
-    {
-      "when": "Dec 8",
-      "title": "It’s AI (SN32) Now Lets Users Share AI Detection Results Through Links",
-      "body": "It’s AI (SN32) introduces interactive shareable AI detection reports, allowing students and educators to review highlighted text, confidence scores, and…",
-      "href": "https://taodaily.io/interactive-ai-detection-reports-activated-through-its-ai-sn32s-new-sharing-feature/",
-      "sn": 32
-    },
-    {
-      "when": "Dec 7",
-      "title": "CoinGecko Added Bittensor To Quantum-Resistant Tier After Mainnet Wallet Upgrade",
-      "body": "CoinGecko added Bittensor to its quantum-resistant category after a mainnet upgrade gave TAO holders three post-quantum wallet options. Network-wide…",
-      "href": "https://taodaily.io/coingecko-added-bittensor-to-quantum-resistant-tier-after-mainnet-wallet-upgrade/",
       "sn": null
     }
   ]
