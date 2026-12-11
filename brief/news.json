@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-12-10T03:11:13Z",
+  "generated_at": "2026-12-11T05:55:08Z",
   "source": "https://taodaily.io/feed/",
   "items": [
+    {
+      "when": "Dec 10",
+      "title": "You Can Now Hire DeBot Agents To Mine and Earn on Bittensor With Zero Technical Setup",
+      "body": "DeBot lets users hire AI agents to mine on Bittensor through Affine (SN120), automating GPU setup, miner registration and training submissions without…",
+      "href": "https://taodaily.io/you-can-now-hire-debot-agents-to-mine-and-earn-on-bittensor-with-zero-technical-setup/",
+      "sn": 120
+    },
+    {
+      "when": "Dec 10",
+      "title": "DeepSeek Wins the Crowd, Claude Wins the Wallet on SayGM (SN28), With 48.5% Off",
+      "body": "More than one in three active SayGM (SN28) accounts used a DeepSeek V4.1 Flash variant last month, but when it came to spending, Claude models took the…",
+      "href": "https://taodaily.io/deepseek-wins-the-crowd-claude-wins-the-wallet-on-saygm-sn28-with-48-5-off/",
+      "sn": 28
+    },
+    {
+      "when": "Dec 10",
+      "title": "Alibaba’s Qwen4-Max Is Now Live on Chutes, With Lower Pricing and a 1M Context Window",
+      "body": "Chutes (SN64) is expanding its access to major AI models with another addition from Alibaba. Its latest integration brings Qwen4-Max to the platform, giving…",
+      "href": "https://taodaily.io/alibabas-qwen4-max-is-now-live-on-chutes-with-lower-pricing-and-a-1m-context-window/",
+      "sn": 64
+    },
+    {
+      "when": "Dec 10",
+      "title": "TPN (SN65) Unlocked DeepSeek-V3.2 Without Touching Its 685 Billion Weights",
+      "body": "TPN (SN65) releases an uncensored DeepSeek-V3.2 adapter that cuts refusals from 98 to 4 in 100 prompts without modifying the model's 685 billion weights.",
+      "href": "https://taodaily.io/tpn-sn65-unlocked-deepseek-v3-2-without-touching-its-685-billion-weights/",
+      "sn": 65
+    },
     {
       "when": "Dec 9",
       "title": "PeakMind: TaoDX’s All-in-One Consumer AI App Powered by Bittensor",
@@ -15,34 +43,6 @@
       "body": "You no longer need to understand how every subnet works to use what it offers. With Bitts, you can brief a team of AI agents through one interface and let…",
       "href": "https://taodaily.io/how-bitts-turns-sn114-into-a-gateway-for-18-subnets-with-emissions-now-funding-its-growth/",
       "sn": 114
-    },
-    {
-      "when": "Dec 9",
-      "title": "Vidaio (SN85) Cuts CCTV Video File Sizes by 85%, Preserves Footage Quality",
-      "body": "Vidaio (SN85) uses AI-powered compression to reduce CCTV video file sizes by 85% while maintaining high visual quality, achieving a VMAF score of 93 out of 100.",
-      "href": "https://taodaily.io/vidaio-sn85-cuts-cctv-video-file-sizes-by-85-preserves-footage-quality/",
-      "sn": 85
-    },
-    {
-      "when": "Dec 9",
-      "title": "Gradients (SN56) Outperforms Human Engineers and Leading AI Fine-Tuning Platforms in Head-to-Head Test",
-      "body": "A general-purpose AI fine-tuning pipeline has beaten both an experienced machine learning engineer and a PhD engineer at a task they were given the freedom…",
-      "href": "https://taodaily.io/gradients-sn56-outperforms-human-engineers-and-leading-ai-fine-tuning-platforms-in-head-to-head-test/",
-      "sn": 56
-    },
-    {
-      "when": "Dec 9",
-      "title": "How Carbon (SN116) Built Holdernomics to Channel Unused Emissions to Long-Term Stakers",
-      "body": "Carbon (SN116) introduces Holdernomics, a Bittensor incentive model that redirects unused emissions into a Loyalty Pool, rewarding long-term alpha stakers…",
-      "href": "https://taodaily.io/how-carbon-sn116-built-holdernomics-to-channel-unused-emissions-to-long-term-stakers/",
-      "sn": 116
-    },
-    {
-      "when": "Dec 8",
-      "title": "Interesting Things to Know About Bittensor Validators, Explained by Crucible Labs’ Eugene Hu",
-      "body": "In a recent episode of Down with the Dev by Crucible Labs, Kelly and Sam sat down with Eugene Hu, one of the network’s early contributors and a builder of…",
-      "href": "https://taodaily.io/interesting-things-to-know-about-bittensor-validators-explained-by-crucible-labs-eugene-hu/",
-      "sn": null
     }
   ]
 }
