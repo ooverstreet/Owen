@@ -1,48 +1,48 @@
 {
-  "generated_at": "2026-12-11T05:55:08Z",
+  "generated_at": "2026-12-12T05:54:11Z",
   "source": "https://taodaily.io/feed/",
   "items": [
+    {
+      "when": "Dec 11",
+      "title": "What Mogmachine Learned Building Taostats, Hippius (SN75), and Other Projects on Bittensor",
+      "body": "Marcus ‘Mogmachine’ Graichen shares lessons from building Taostats, Hippius, and other Bittensor projects, exploring agentic AI, real world adoption, and…",
+      "href": "https://taodaily.io/what-mogmachine-learned-building-taostats-hippius-sn75-and-other-projects-on-bittensor/",
+      "sn": 75
+    },
+    {
+      "when": "Dec 11",
+      "title": "CADmind (SN42) Shows Claude Sonnet 5.5 Designing an RC Submarine With 3,662 Engineering Failure Tests",
+      "body": "An AI agent has designed a working RC submarine from a client brief, handled multiple design revisions and passed dozens of engineering checks without…",
+      "href": "https://taodaily.io/cadmind-sn42-shows-claude-sonnet-5-5-designing-an-rc-submarine-with-3662-engineering-failure-tests/",
+      "sn": 42
+    },
+    {
+      "when": "Dec 11",
+      "title": "What Is Harnyx (SN67)? Inside Bittensor’s Open Competition for AI Deep Research",
+      "body": "AI deep research is becoming one of the most demanding uses of language models, but producing reliable reports still requires several tools, multiple…",
+      "href": "https://taodaily.io/what-is-harnyx-sn67-inside-bittensors-open-competition-for-ai-deep-research/",
+      "sn": 67
+    },
+    {
+      "when": "Dec 11",
+      "title": "Bittensor to Become One of First Quantum-Resistant Blockchains on Dec. 17",
+      "body": "Bittensor will complete its quantum-resistant blockchain upgrade on December 17, securing block production and finality while enabling existing TAO holders…",
+      "href": "https://taodaily.io/bittensor-to-become-one-of-first-quantum-resistant-blockchains-on-dec-17/",
+      "sn": null
+    },
+    {
+      "when": "Dec 11",
+      "title": "Robots Can Now Tap Into Bittensor’s Best AI Models Through peaqOS",
+      "body": "peaqOS connects robots to Bittensor's winning AI models, enabling machines to access decentralized AI, execute model-guided tasks, and verify every…",
+      "href": "https://taodaily.io/robots-can-now-tap-into-bittensors-best-ai-models-through-peaqos/",
+      "sn": null
+    },
     {
       "when": "Dec 10",
       "title": "You Can Now Hire DeBot Agents To Mine and Earn on Bittensor With Zero Technical Setup",
       "body": "DeBot lets users hire AI agents to mine on Bittensor through Affine (SN120), automating GPU setup, miner registration and training submissions without…",
       "href": "https://taodaily.io/you-can-now-hire-debot-agents-to-mine-and-earn-on-bittensor-with-zero-technical-setup/",
       "sn": 120
-    },
-    {
-      "when": "Dec 10",
-      "title": "DeepSeek Wins the Crowd, Claude Wins the Wallet on SayGM (SN28), With 48.5% Off",
-      "body": "More than one in three active SayGM (SN28) accounts used a DeepSeek V4.1 Flash variant last month, but when it came to spending, Claude models took the…",
-      "href": "https://taodaily.io/deepseek-wins-the-crowd-claude-wins-the-wallet-on-saygm-sn28-with-48-5-off/",
-      "sn": 28
-    },
-    {
-      "when": "Dec 10",
-      "title": "Alibaba’s Qwen4-Max Is Now Live on Chutes, With Lower Pricing and a 1M Context Window",
-      "body": "Chutes (SN64) is expanding its access to major AI models with another addition from Alibaba. Its latest integration brings Qwen4-Max to the platform, giving…",
-      "href": "https://taodaily.io/alibabas-qwen4-max-is-now-live-on-chutes-with-lower-pricing-and-a-1m-context-window/",
-      "sn": 64
-    },
-    {
-      "when": "Dec 10",
-      "title": "TPN (SN65) Unlocked DeepSeek-V3.2 Without Touching Its 685 Billion Weights",
-      "body": "TPN (SN65) releases an uncensored DeepSeek-V3.2 adapter that cuts refusals from 98 to 4 in 100 prompts without modifying the model's 685 billion weights.",
-      "href": "https://taodaily.io/tpn-sn65-unlocked-deepseek-v3-2-without-touching-its-685-billion-weights/",
-      "sn": 65
-    },
-    {
-      "when": "Dec 9",
-      "title": "PeakMind: TaoDX’s All-in-One Consumer AI App Powered by Bittensor",
-      "body": "Explore PeakMind, TaoDX’s Bittensor-powered AI app for chat, coding, image and video creation, and AI films, bringing services from multiple specialized…",
-      "href": "https://taodaily.io/peakmind-taodxs-all-in-one-consumer-ai-app-powered-by-bittensor/",
-      "sn": null
-    },
-    {
-      "when": "Dec 9",
-      "title": "How Bitts Turns SN114 Into a Gateway for 18 Subnets, With Emissions Now Funding Its Growth",
-      "body": "You no longer need to understand how every subnet works to use what it offers. With Bitts, you can brief a team of AI agents through one interface and let…",
-      "href": "https://taodaily.io/how-bitts-turns-sn114-into-a-gateway-for-18-subnets-with-emissions-now-funding-its-growth/",
-      "sn": 114
     }
   ]
 }
