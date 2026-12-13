@@ -1,48 +1,48 @@
 {
-  "generated_at": "2026-12-12T05:54:11Z",
+  "generated_at": "2026-12-13T04:32:38Z",
   "source": "https://taodaily.io/feed/",
   "items": [
+    {
+      "when": "Dec 12",
+      "title": "7 Insights From E099 Novelty Search That Show Bittensor Is Moving Faster Than The Noise",
+      "body": "E099 Novelty Search covered several developments that show how quickly Bittensor’s infrastructure and applications are advancing. Const walked through a…",
+      "href": "https://taodaily.io/7-insights-from-e099-novelty-search-that-show-bittensor-is-moving-faster-than-the-noise/",
+      "sn": null
+    },
+    {
+      "when": "Dec 12",
+      "title": "Microtensor (SN129)’s Document Intelligence Arena to Turn Messy PDFs and Scans Into Clean Data",
+      "body": "Microtensor (SN129) launches a Document Intelligence Arena to develop specialised AI models that turn complex PDFs, scanned documents and forms into clean,…",
+      "href": "https://taodaily.io/microtensor-sn129s-document-intelligence-arena-to-turn-messy-pdfs-and-scans-into-clean-data/",
+      "sn": 129
+    },
+    {
+      "when": "Dec 12",
+      "title": "Horde (SN12) Releases FactoryHorde Litepaper for Competitive AI Software Development",
+      "body": "FactoryHorde's litepaper details how AI software factories will compete on Bittensor SN12, covering validator scoring, decentralized development, commercial…",
+      "href": "https://taodaily.io/horde-sn12-releases-factoryhorde-litepaper-for-competitive-ai-software-development/",
+      "sn": 12
+    },
+    {
+      "when": "Dec 12",
+      "title": "Gradients AI (SN56) Beats PhD-Tuned Translation Quality Without Manual Tuning",
+      "body": "An automated fine-tuning pipeline has outperformed two experienced machine learning engineers on English-to-Japanese translation, and the latest results…",
+      "href": "https://taodaily.io/gradients-ai-sn56-beats-phd-tuned-translation-quality-without-manual-tuning/",
+      "sn": 56
+    },
+    {
+      "when": "Dec 12",
+      "title": "Macrocosmos Expands IOTA (SN9) to NVIDIA Hopper and Blackwell Confidential GPUs",
+      "body": "Macrocosmos expands IOTA (SN9) with NVIDIA Hopper and Blackwell Confidential GPUs, enabling secure distributed AI training and enterprise computing.",
+      "href": "https://taodaily.io/macrocosmos-expands-iota-sn9-to-nvidia-hopper-and-blackwell-confidential-gpus/",
+      "sn": 9
+    },
     {
       "when": "Dec 11",
       "title": "What Mogmachine Learned Building Taostats, Hippius (SN75), and Other Projects on Bittensor",
       "body": "Marcus ‘Mogmachine’ Graichen shares lessons from building Taostats, Hippius, and other Bittensor projects, exploring agentic AI, real world adoption, and…",
       "href": "https://taodaily.io/what-mogmachine-learned-building-taostats-hippius-sn75-and-other-projects-on-bittensor/",
       "sn": 75
-    },
-    {
-      "when": "Dec 11",
-      "title": "CADmind (SN42) Shows Claude Sonnet 5.5 Designing an RC Submarine With 3,662 Engineering Failure Tests",
-      "body": "An AI agent has designed a working RC submarine from a client brief, handled multiple design revisions and passed dozens of engineering checks without…",
-      "href": "https://taodaily.io/cadmind-sn42-shows-claude-sonnet-5-5-designing-an-rc-submarine-with-3662-engineering-failure-tests/",
-      "sn": 42
-    },
-    {
-      "when": "Dec 11",
-      "title": "What Is Harnyx (SN67)? Inside Bittensor’s Open Competition for AI Deep Research",
-      "body": "AI deep research is becoming one of the most demanding uses of language models, but producing reliable reports still requires several tools, multiple…",
-      "href": "https://taodaily.io/what-is-harnyx-sn67-inside-bittensors-open-competition-for-ai-deep-research/",
-      "sn": 67
-    },
-    {
-      "when": "Dec 11",
-      "title": "Bittensor to Become One of First Quantum-Resistant Blockchains on Dec. 17",
-      "body": "Bittensor will complete its quantum-resistant blockchain upgrade on December 17, securing block production and finality while enabling existing TAO holders…",
-      "href": "https://taodaily.io/bittensor-to-become-one-of-first-quantum-resistant-blockchains-on-dec-17/",
-      "sn": null
-    },
-    {
-      "when": "Dec 11",
-      "title": "Robots Can Now Tap Into Bittensor’s Best AI Models Through peaqOS",
-      "body": "peaqOS connects robots to Bittensor's winning AI models, enabling machines to access decentralized AI, execute model-guided tasks, and verify every…",
-      "href": "https://taodaily.io/robots-can-now-tap-into-bittensors-best-ai-models-through-peaqos/",
-      "sn": null
-    },
-    {
-      "when": "Dec 10",
-      "title": "You Can Now Hire DeBot Agents To Mine and Earn on Bittensor With Zero Technical Setup",
-      "body": "DeBot lets users hire AI agents to mine on Bittensor through Affine (SN120), automating GPU setup, miner registration and training submissions without…",
-      "href": "https://taodaily.io/you-can-now-hire-debot-agents-to-mine-and-earn-on-bittensor-with-zero-technical-setup/",
-      "sn": 120
     }
   ]
 }
