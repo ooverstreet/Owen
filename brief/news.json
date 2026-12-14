@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-12-13T04:32:38Z",
+  "generated_at": "2026-12-14T03:48:12Z",
   "source": "https://taodaily.io/feed/",
   "items": [
+    {
+      "when": "Dec 14",
+      "title": "Five Things People Built With AskLinus That Are Worth Your Time",
+      "body": "From a 3D anatomy explorer to a blunt look at TAO dilution, the first wave of AskLinus builds shows what happens when Bittensor subnets do the heavy lifting.",
+      "href": "https://taodaily.io/five-things-people-built-with-asklinus-that-are-worth-your-time/",
+      "sn": null
+    },
+    {
+      "when": "Dec 13",
+      "title": "Ormas (SN76) Launches Bridge for AI Agents to Order Verified Coding Work",
+      "body": "Ormas (SN76) launches a bridge that lets AI agents outsource coding tasks on Bittensor, with human spending approval and payment only for verified results.",
+      "href": "https://taodaily.io/ormas-sn76-launches-bridge-for-ai-agents-to-order-verified-coding-work/",
+      "sn": 76
+    },
+    {
+      "when": "Dec 13",
+      "title": "UR Network (SN25) Cuts Latency From 19.6 Seconds to 0.05 in Three Apex (SN1) Competition Rounds",
+      "body": "UR Network (SN25) has reduced its slow-end request completion time from 19.6 seconds to just 0.05 seconds in a three-round competition on Apex (SN1),…",
+      "href": "https://taodaily.io/ur-network-sn25-cuts-latency-from-19-6-seconds-to-0-05-in-three-apex-sn1-competition-rounds/",
+      "sn": 25
+    },
+    {
+      "when": "Dec 13",
+      "title": "Harnyx (SN67) Ahead of Claude Opus in Research Accuracy at Less Than 1% of Its Cost",
+      "body": "Harnyx (SN67) achieves 81% research accuracy at less than 1% of Opus's cost, using open AI research and Bittensor's decentralised competition.",
+      "href": "https://taodaily.io/harnyx-sn67-ahead-of-opus-in-research-accuracy-at-less-than-1-of-its-cost/",
+      "sn": 67
+    },
     {
       "when": "Dec 12",
       "title": "7 Insights From E099 Novelty Search That Show Bittensor Is Moving Faster Than The Noise",
@@ -15,34 +43,6 @@
       "body": "Microtensor (SN129) launches a Document Intelligence Arena to develop specialised AI models that turn complex PDFs, scanned documents and forms into clean,…",
       "href": "https://taodaily.io/microtensor-sn129s-document-intelligence-arena-to-turn-messy-pdfs-and-scans-into-clean-data/",
       "sn": 129
-    },
-    {
-      "when": "Dec 12",
-      "title": "Horde (SN12) Releases FactoryHorde Litepaper for Competitive AI Software Development",
-      "body": "FactoryHorde's litepaper details how AI software factories will compete on Bittensor SN12, covering validator scoring, decentralized development, commercial…",
-      "href": "https://taodaily.io/horde-sn12-releases-factoryhorde-litepaper-for-competitive-ai-software-development/",
-      "sn": 12
-    },
-    {
-      "when": "Dec 12",
-      "title": "Gradients AI (SN56) Beats PhD-Tuned Translation Quality Without Manual Tuning",
-      "body": "An automated fine-tuning pipeline has outperformed two experienced machine learning engineers on English-to-Japanese translation, and the latest results…",
-      "href": "https://taodaily.io/gradients-ai-sn56-beats-phd-tuned-translation-quality-without-manual-tuning/",
-      "sn": 56
-    },
-    {
-      "when": "Dec 12",
-      "title": "Macrocosmos Expands IOTA (SN9) to NVIDIA Hopper and Blackwell Confidential GPUs",
-      "body": "Macrocosmos expands IOTA (SN9) with NVIDIA Hopper and Blackwell Confidential GPUs, enabling secure distributed AI training and enterprise computing.",
-      "href": "https://taodaily.io/macrocosmos-expands-iota-sn9-to-nvidia-hopper-and-blackwell-confidential-gpus/",
-      "sn": 9
-    },
-    {
-      "when": "Dec 11",
-      "title": "What Mogmachine Learned Building Taostats, Hippius (SN75), and Other Projects on Bittensor",
-      "body": "Marcus ‘Mogmachine’ Graichen shares lessons from building Taostats, Hippius, and other Bittensor projects, exploring agentic AI, real world adoption, and…",
-      "href": "https://taodaily.io/what-mogmachine-learned-building-taostats-hippius-sn75-and-other-projects-on-bittensor/",
-      "sn": 75
     }
   ]
 }
