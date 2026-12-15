@@ -1,48 +1,48 @@
 {
-  "generated_at": "2026-12-14T03:48:12Z",
+  "generated_at": "2026-12-15T10:06:37Z",
   "source": "https://taodaily.io/feed/",
   "items": [
     {
+      "when": "Dec 15",
+      "title": "You Can Now Bet Against Bittensor Subnets on Testnet",
+      "body": "Bittensor has launched its on-chain lending and shorting system on testnet, allowing users to borrow against subnet liquidity pools and bet on falling alpha…",
+      "href": "https://taodaily.io/you-can-now-bet-against-bittensor-subnets-on-testnet/",
+      "sn": null
+    },
+    {
       "when": "Dec 14",
-      "title": "Five Things People Built With AskLinus That Are Worth Your Time",
-      "body": "From a 3D anatomy explorer to a blunt look at TAO dilution, the first wave of AskLinus builds shows what happens when Bittensor subnets do the heavy lifting.",
-      "href": "https://taodaily.io/five-things-people-built-with-asklinus-that-are-worth-your-time/",
+      "title": "How the Proposed TRACE Act Could Push Developers Straight to Bittensor",
+      "body": "The proposed TRACE Act could add identity checks to open AI model access. Explore how Bittensor’s decentralized AI infrastructure may offer developers an…",
+      "href": "https://taodaily.io/how-the-proposed-trace-act-could-push-developers-straight-to-bittensor/",
       "sn": null
     },
     {
-      "when": "Dec 13",
-      "title": "Ormas (SN76) Launches Bridge for AI Agents to Order Verified Coding Work",
-      "body": "Ormas (SN76) launches a bridge that lets AI agents outsource coding tasks on Bittensor, with human spending approval and payment only for verified results.",
-      "href": "https://taodaily.io/ormas-sn76-launches-bridge-for-ai-agents-to-order-verified-coding-work/",
-      "sn": 76
-    },
-    {
-      "when": "Dec 13",
-      "title": "UR Network (SN25) Cuts Latency From 19.6 Seconds to 0.05 in Three Apex (SN1) Competition Rounds",
-      "body": "UR Network (SN25) has reduced its slow-end request completion time from 19.6 seconds to just 0.05 seconds in a three-round competition on Apex (SN1),…",
-      "href": "https://taodaily.io/ur-network-sn25-cuts-latency-from-19-6-seconds-to-0-05-in-three-apex-sn1-competition-rounds/",
-      "sn": 25
-    },
-    {
-      "when": "Dec 13",
-      "title": "Harnyx (SN67) Ahead of Claude Opus in Research Accuracy at Less Than 1% of Its Cost",
-      "body": "Harnyx (SN67) achieves 81% research accuracy at less than 1% of Opus's cost, using open AI research and Bittensor's decentralised competition.",
-      "href": "https://taodaily.io/harnyx-sn67-ahead-of-opus-in-research-accuracy-at-less-than-1-of-its-cost/",
-      "sn": 67
-    },
-    {
-      "when": "Dec 12",
-      "title": "7 Insights From E099 Novelty Search That Show Bittensor Is Moving Faster Than The Noise",
-      "body": "E099 Novelty Search covered several developments that show how quickly Bittensor’s infrastructure and applications are advancing. Const walked through a…",
-      "href": "https://taodaily.io/7-insights-from-e099-novelty-search-that-show-bittensor-is-moving-faster-than-the-noise/",
+      "when": "Dec 14",
+      "title": "Why a Six-Figure TAO Holder Believes Bittensor Will Be One of 2027’s Top Alts",
+      "body": "Bitcoin has just printed some of its lowest levels in years. Attention has shifted heavily towards AI, and closed-source giants continue to dominate the…",
+      "href": "https://taodaily.io/why-a-six-figure-tao-holder-believes-bittensor-will-be-one-of-2027s-top-alts/",
       "sn": null
     },
     {
-      "when": "Dec 12",
-      "title": "Microtensor (SN129)’s Document Intelligence Arena to Turn Messy PDFs and Scans Into Clean Data",
-      "body": "Microtensor (SN129) launches a Document Intelligence Arena to develop specialised AI models that turn complex PDFs, scanned documents and forms into clean,…",
-      "href": "https://taodaily.io/microtensor-sn129s-document-intelligence-arena-to-turn-messy-pdfs-and-scans-into-clean-data/",
-      "sn": 129
+      "when": "Dec 14",
+      "title": "Mark Zuckerberg Just Described Bittensor Without Saying Its Name",
+      "body": "Mark Zuckerberg believes the future of AI should not be controlled by a handful of powerful companies. He wants the technology distributed widely, with more…",
+      "href": "https://taodaily.io/mark-zuckerberg-just-described-bittensor-without-saying-its-name/",
+      "sn": null
+    },
+    {
+      "when": "Dec 14",
+      "title": "The AI Labs Built the Race. Bittensor Is Rewriting the Price Tag.",
+      "body": "OpenAI and DeepSeek shipped new models days apart, with a price gap of more than 50x. James Altucher says the real money is moving to whoever routes between…",
+      "href": "https://taodaily.io/the-ai-labs-built-the-race-bittensor-is-rewriting-the-price-tag/",
+      "sn": null
+    },
+    {
+      "when": "Dec 14",
+      "title": "Hippius (SN75) Confidential Sandboxes Debut as Secure, Private Homes for AI Agents",
+      "body": "Hippius (SN75) launches Confidential Sandboxes, using AMD SEV-SNP encryption, isolated virtual machines and cryptographic erasure to give AI agents a…",
+      "href": "https://taodaily.io/hippius-sn75-confidential-sandboxes-debut-as-secure-private-homes-for-ai-agents/",
+      "sn": 75
     }
   ]
 }
