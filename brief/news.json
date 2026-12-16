@@ -1,48 +1,48 @@
 {
-  "generated_at": "2026-12-15T10:06:37Z",
+  "generated_at": "2026-12-16T21:07:46Z",
   "source": "https://taodaily.io/feed/",
   "items": [
     {
+      "when": "Dec 16",
+      "title": "REAX 1.5 Achieved Better Decision Quality at 55% Lower GPU Costs Than REAX 1.4",
+      "body": "REAX (SN92) launches REAX 1.5, improving AI decision quality while cutting GPU costs by 55% and reducing response times by 2.5x compared with REAX 1.4.",
+      "href": "https://taodaily.io/reax-1-5-achieved-better-decision-quality-at-55-lower-gpu-costs-than-reax-1-4/",
+      "sn": 92
+    },
+    {
+      "when": "Dec 16",
+      "title": "How It’s AI (SN32) Is Humanizing AI Text for Over 400 Million Arabic Speakers",
+      "body": "It's AI (SN32) adds Arabic to its AI humanizer validation, using 126,000 native Arabic texts across eight genres to test more natural, human-like…",
+      "href": "https://taodaily.io/how-its-ai-sn32-is-humanizing-ai-text-for-over-400-million-arabic-speakers/",
+      "sn": 32
+    },
+    {
+      "when": "Dec 16",
+      "title": "Bittensor Takes Subnet Shorting Live on Mainnet, Opening a New Way to Bet Against Alpha",
+      "body": "Bittensor traders can now bet against individual subnet tokens directly on-chain. Following the testnet rollout, shorting is now live on mainnet, giving…",
+      "href": "https://taodaily.io/bittensor-takes-subnet-shorting-live-on-mainnet-opening-a-new-way-to-bet-against-alpha/",
+      "sn": null
+    },
+    {
+      "when": "Dec 16",
+      "title": "yuBOT Launches as Serious Open-Source Rival to Grok Bot, Muse and Dots",
+      "body": "Grok Bot, Muse and Dots now have a serious rival. OpenTensor is backing yuBot, an open-source AI assistant built by Score (SN44), which combines multiple…",
+      "href": "https://taodaily.io/yubot-launches-as-serious-open-source-rival-to-grok-bot-muse-and-dots/",
+      "sn": 44
+    },
+    {
+      "when": "Dec 16",
+      "title": "Beam Media Now Lets Users Record Calls, Stages, and Livestreams",
+      "body": "Beam Media, powered by SN105, now lets users record video calls, stages, and livestreams, adding session playback to its decentralized communication platform.",
+      "href": "https://taodaily.io/beam-media-now-lets-users-record-calls-stages-and-livestreams/",
+      "sn": 105
+    },
+    {
       "when": "Dec 15",
-      "title": "You Can Now Bet Against Bittensor Subnets on Testnet",
-      "body": "Bittensor has launched its on-chain lending and shorting system on testnet, allowing users to borrow against subnet liquidity pools and bet on falling alpha…",
-      "href": "https://taodaily.io/you-can-now-bet-against-bittensor-subnets-on-testnet/",
+      "title": "AskLinus Launches a Virtual Data Center, Bringing AI Models, GPUs and Storage Under One API",
+      "body": "The new platform brings together multiple Bittensor subnets to offer developers and businesses an alternative to centralized AI infrastructure without…",
+      "href": "https://taodaily.io/asklinus-launches-a-virtual-data-center-bringing-ai-models-gpus-and-storage-under-one-api/",
       "sn": null
-    },
-    {
-      "when": "Dec 14",
-      "title": "How the Proposed TRACE Act Could Push Developers Straight to Bittensor",
-      "body": "The proposed TRACE Act could add identity checks to open AI model access. Explore how Bittensor’s decentralized AI infrastructure may offer developers an…",
-      "href": "https://taodaily.io/how-the-proposed-trace-act-could-push-developers-straight-to-bittensor/",
-      "sn": null
-    },
-    {
-      "when": "Dec 14",
-      "title": "Why a Six-Figure TAO Holder Believes Bittensor Will Be One of 2027’s Top Alts",
-      "body": "Bitcoin has just printed some of its lowest levels in years. Attention has shifted heavily towards AI, and closed-source giants continue to dominate the…",
-      "href": "https://taodaily.io/why-a-six-figure-tao-holder-believes-bittensor-will-be-one-of-2027s-top-alts/",
-      "sn": null
-    },
-    {
-      "when": "Dec 14",
-      "title": "Mark Zuckerberg Just Described Bittensor Without Saying Its Name",
-      "body": "Mark Zuckerberg believes the future of AI should not be controlled by a handful of powerful companies. He wants the technology distributed widely, with more…",
-      "href": "https://taodaily.io/mark-zuckerberg-just-described-bittensor-without-saying-its-name/",
-      "sn": null
-    },
-    {
-      "when": "Dec 14",
-      "title": "The AI Labs Built the Race. Bittensor Is Rewriting the Price Tag.",
-      "body": "OpenAI and DeepSeek shipped new models days apart, with a price gap of more than 50x. James Altucher says the real money is moving to whoever routes between…",
-      "href": "https://taodaily.io/the-ai-labs-built-the-race-bittensor-is-rewriting-the-price-tag/",
-      "sn": null
-    },
-    {
-      "when": "Dec 14",
-      "title": "Hippius (SN75) Confidential Sandboxes Debut as Secure, Private Homes for AI Agents",
-      "body": "Hippius (SN75) launches Confidential Sandboxes, using AMD SEV-SNP encryption, isolated virtual machines and cryptographic erasure to give AI agents a…",
-      "href": "https://taodaily.io/hippius-sn75-confidential-sandboxes-debut-as-secure-private-homes-for-ai-agents/",
-      "sn": 75
     }
   ]
 }
