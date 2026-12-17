@@ -1,48 +1,48 @@
 {
-  "generated_at": "2026-12-16T21:07:46Z",
+  "generated_at": "2026-12-17T17:56:22Z",
   "source": "https://taodaily.io/feed/",
   "items": [
     {
-      "when": "Dec 16",
-      "title": "REAX 1.5 Achieved Better Decision Quality at 55% Lower GPU Costs Than REAX 1.4",
-      "body": "REAX (SN92) launches REAX 1.5, improving AI decision quality while cutting GPU costs by 55% and reducing response times by 2.5x compared with REAX 1.4.",
-      "href": "https://taodaily.io/reax-1-5-achieved-better-decision-quality-at-55-lower-gpu-costs-than-reax-1-4/",
-      "sn": 92
-    },
-    {
-      "when": "Dec 16",
-      "title": "How It’s AI (SN32) Is Humanizing AI Text for Over 400 Million Arabic Speakers",
-      "body": "It's AI (SN32) adds Arabic to its AI humanizer validation, using 126,000 native Arabic texts across eight genres to test more natural, human-like…",
-      "href": "https://taodaily.io/how-its-ai-sn32-is-humanizing-ai-text-for-over-400-million-arabic-speakers/",
-      "sn": 32
-    },
-    {
-      "when": "Dec 16",
-      "title": "Bittensor Takes Subnet Shorting Live on Mainnet, Opening a New Way to Bet Against Alpha",
-      "body": "Bittensor traders can now bet against individual subnet tokens directly on-chain. Following the testnet rollout, shorting is now live on mainnet, giving…",
-      "href": "https://taodaily.io/bittensor-takes-subnet-shorting-live-on-mainnet-opening-a-new-way-to-bet-against-alpha/",
+      "when": "Dec 17",
+      "title": "Bittensor Activates 1,000 Daily TAO Burns in Major Network Upgrade",
+      "body": "Bittensor v508 introduces 1,000 daily TAO burns, reducing token supply growth while upgrading subnet liquidity, lending infrastructure, and developer tools.",
+      "href": "https://taodaily.io/bittensor-activates-1000-daily-tao-burns-in-major-network-upgrade/",
       "sn": null
     },
     {
-      "when": "Dec 16",
-      "title": "yuBOT Launches as Serious Open-Source Rival to Grok Bot, Muse and Dots",
-      "body": "Grok Bot, Muse and Dots now have a serious rival. OpenTensor is backing yuBot, an open-source AI assistant built by Score (SN44), which combines multiple…",
-      "href": "https://taodaily.io/yubot-launches-as-serious-open-source-rival-to-grok-bot-muse-and-dots/",
-      "sn": 44
+      "when": "Dec 17",
+      "title": "Ditto (SN118) Launches Dreams API, Bringing AI Memory to Developers With TAO Payments",
+      "body": "AI agents can now use Ditto’s memory system without running through the full Ditto application. The new Dreams API gives developers access to the same…",
+      "href": "https://taodaily.io/ditto-sn118-launches-dreams-api-bringing-ai-memory-to-developers-with-tao-payments/",
+      "sn": 118
     },
     {
-      "when": "Dec 16",
-      "title": "Beam Media Now Lets Users Record Calls, Stages, and Livestreams",
-      "body": "Beam Media, powered by SN105, now lets users record video calls, stages, and livestreams, adding session playback to its decentralized communication platform.",
-      "href": "https://taodaily.io/beam-media-now-lets-users-record-calls-stages-and-livestreams/",
-      "sn": 105
-    },
-    {
-      "when": "Dec 15",
-      "title": "AskLinus Launches a Virtual Data Center, Bringing AI Models, GPUs and Storage Under One API",
-      "body": "The new platform brings together multiple Bittensor subnets to offer developers and businesses an alternative to centralized AI infrastructure without…",
-      "href": "https://taodaily.io/asklinus-launches-a-virtual-data-center-bringing-ai-models-gpus-and-storage-under-one-api/",
+      "when": "Dec 17",
+      "title": "Yuma Exec, Youssef El Moujahid, Unpacked How ASMR Could Reshape Bittensor’s Liquidity System",
+      "body": "Yuma’s Youssef El Moujahid explains how ASMR could help Bittensor right-size subnet liquidity, improve price discovery, and align pool depth with actual…",
+      "href": "https://taodaily.io/yuma-exec-youssef-el-moujahid-unpacked-how-asmr-could-reshape-bittensors-liquidity-system/",
       "sn": null
+    },
+    {
+      "when": "Dec 17",
+      "title": "Trishool (SN23) Opens Access to Abliterated GLM 5.3, Bringing Private Cyber AI to Bittensor",
+      "body": "Security teams can now use an open-weight AI model for sensitive cybersecurity work without exposing their prompts, code or incident data to the service…",
+      "href": "https://taodaily.io/trishool-sn23-opens-access-to-abliterated-glm-5-3-bringing-private-cyber-ai-to-bittensor/",
+      "sn": 23
+    },
+    {
+      "when": "Dec 17",
+      "title": "SayGM (SN28) Adds 30 Gemini AI Voices at 48.5% Off, Bringing Text-to-Speech to Its Private Gateway",
+      "body": "SayGM (SN28) is expanding beyond text generation, with developers now able to turn written content into speech using 30 different AI voices, all through the…",
+      "href": "https://taodaily.io/saygm-sn28-adds-30-gemini-ai-voices-at-48-5-off-bringing-text-to-speech-to-its-private-gateway/",
+      "sn": 28
+    },
+    {
+      "when": "Dec 17",
+      "title": "Hippius (SN75) to Keep GPU Pod Data Safe With Free Auto-Backups on Lium (SN51)",
+      "body": "Hippius (SN75) partners with Lium (SN51) to provide free automatic GPU pod backups, helping miners protect workload data through decentralized storage…",
+      "href": "https://taodaily.io/hippius-sn75-to-keep-gpu-pod-data-safe-with-free-auto-backups-on-lium-sn51/",
+      "sn": 75
     }
   ]
 }
