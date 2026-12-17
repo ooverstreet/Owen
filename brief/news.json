@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-17T17:56:22Z",
+  "generated_at": "2026-12-17T22:50:20Z",
   "source": "https://taodaily.io/feed/",
   "items": [
+    {
+      "when": "Dec 17",
+      "title": "How RADiant Plans to Transform Medical Imaging in Africa With Bittensor",
+      "body": "RADiant is building AI-powered radiology on Bittensor to help prioritize urgent chest X-rays, address Africa’s radiologist shortage and generate commercial…",
+      "href": "https://taodaily.io/how-radiant-plans-to-transform-medical-imaging-in-africa-with-bittensor/",
+      "sn": null
+    },
+    {
+      "when": "Dec 17",
+      "title": "Coinbase Launches TAO Staking With Daily Rewards",
+      "body": "Coinbase has switched on staking for TAO, giving customers who already hold the token on the exchange a way to earn yield without moving it to an external…",
+      "href": "https://taodaily.io/coinbase-launches-tao-staking-with-daily-rewards/",
+      "sn": null
+    },
     {
       "when": "Dec 17",
       "title": "Bittensor Activates 1,000 Daily TAO Burns in Major Network Upgrade",
@@ -29,20 +43,6 @@
       "body": "Security teams can now use an open-weight AI model for sensitive cybersecurity work without exposing their prompts, code or incident data to the service…",
       "href": "https://taodaily.io/trishool-sn23-opens-access-to-abliterated-glm-5-3-bringing-private-cyber-ai-to-bittensor/",
       "sn": 23
-    },
-    {
-      "when": "Dec 17",
-      "title": "SayGM (SN28) Adds 30 Gemini AI Voices at 48.5% Off, Bringing Text-to-Speech to Its Private Gateway",
-      "body": "SayGM (SN28) is expanding beyond text generation, with developers now able to turn written content into speech using 30 different AI voices, all through the…",
-      "href": "https://taodaily.io/saygm-sn28-adds-30-gemini-ai-voices-at-48-5-off-bringing-text-to-speech-to-its-private-gateway/",
-      "sn": 28
-    },
-    {
-      "when": "Dec 17",
-      "title": "Hippius (SN75) to Keep GPU Pod Data Safe With Free Auto-Backups on Lium (SN51)",
-      "body": "Hippius (SN75) partners with Lium (SN51) to provide free automatic GPU pod backups, helping miners protect workload data through decentralized storage…",
-      "href": "https://taodaily.io/hippius-sn75-to-keep-gpu-pod-data-safe-with-free-auto-backups-on-lium-sn51/",
-      "sn": 75
     }
   ]
 }
