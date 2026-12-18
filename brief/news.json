@@ -1,48 +1,48 @@
 {
-  "generated_at": "2026-12-17T22:50:20Z",
+  "generated_at": "2026-12-18T22:50:37Z",
   "source": "https://taodaily.io/feed/",
   "items": [
     {
-      "when": "Dec 17",
-      "title": "How RADiant Plans to Transform Medical Imaging in Africa With Bittensor",
-      "body": "RADiant is building AI-powered radiology on Bittensor to help prioritize urgent chest X-rays, address Africa’s radiologist shortage and generate commercial…",
-      "href": "https://taodaily.io/how-radiant-plans-to-transform-medical-imaging-in-africa-with-bittensor/",
+      "when": "Dec 18",
+      "title": "Bittensor’s 18% Liquidity Tax Explained: How the Network Burns 1,000 TAO Daily",
+      "body": "Bittensor now burns about 1,000 TAO a day. Here's a simple guide to the 18% subnet liquidity tax in Release 508 and what it means for TAO and alpha holders.",
+      "href": "https://taodaily.io/bittensors-18-liquidity-tax-explained-how-the-network-burns-1000-tao-daily/",
       "sn": null
     },
     {
-      "when": "Dec 17",
-      "title": "Coinbase Launches TAO Staking With Daily Rewards",
-      "body": "Coinbase has switched on staking for TAO, giving customers who already hold the token on the exchange a way to earn yield without moving it to an external…",
-      "href": "https://taodaily.io/coinbase-launches-tao-staking-with-daily-rewards/",
+      "when": "Dec 18",
+      "title": "Bittensor’s V509 Introduces New System to Reward Capital Retention and Real Subnet Usage",
+      "body": "V509 upgrade introduces a new emission system designed to reward subnets that retain TAO, generate real usage and attract long-term capital.",
+      "href": "https://taodaily.io/bittensors-v509-introduces-new-system-to-reward-capital-retention-and-real-subnet-usage/",
       "sn": null
     },
     {
-      "when": "Dec 17",
-      "title": "Bittensor Activates 1,000 Daily TAO Burns in Major Network Upgrade",
-      "body": "Bittensor v508 introduces 1,000 daily TAO burns, reducing token supply growth while upgrading subnet liquidity, lending infrastructure, and developer tools.",
-      "href": "https://taodaily.io/bittensor-activates-1000-daily-tao-burns-in-major-network-upgrade/",
+      "when": "Dec 18",
+      "title": "Hippius (SN75) Puts Its Entire Confidential Cloud Stack Under One Account, Starting at $1",
+      "body": "Hippius (SN75) is bringing compute, storage and developer infrastructure together under one account, giving users access to everything from private AI-agent…",
+      "href": "https://taodaily.io/hippius-sn75-puts-its-entire-confidential-cloud-stack-under-one-account-starting-at-1/",
+      "sn": 75
+    },
+    {
+      "when": "Dec 18",
+      "title": "Gradients (SN56) Extends Its Decentralized Competition Beyond Model Training Into Model Compression",
+      "body": "Gradients (SN56) expands its decentralized AI competition into model compression, with early results showing smaller models and better quality retention.",
+      "href": "https://taodaily.io/gradients-sn56-extends-decentralized-competition-beyond-model-training-into-model-compression/",
+      "sn": 56
+    },
+    {
+      "when": "Dec 18",
+      "title": "Engy (SN53) Just Locked Three Big Kimi Customers and Is Scaling DeepSeek Toward 500 Billion Tokens a Day",
+      "body": "Engy (SN53) is moving beyond competing on cheap AI inference, with growing customer commitments now pushing the subnet to prepare for much larger workloads.…",
+      "href": "https://taodaily.io/engy-sn53-just-locked-three-big-kimi-customers-and-is-scaling-deepseek-toward-500-billion-tokens-a-day/",
+      "sn": 53
+    },
+    {
+      "when": "Dec 18",
+      "title": "Bittensor Made History as the First Major Blockchain to Achieve Full Quantum Resistance",
+      "body": "Bittensor becomes the first major blockchain to achieve full post-quantum security, upgrading all 20 consensus validator slots to ML-DSA-44 signatures.",
+      "href": "https://taodaily.io/bittensor-made-history-as-the-first-major-blockchain-to-achieve-full-quantum-resistance/",
       "sn": null
-    },
-    {
-      "when": "Dec 17",
-      "title": "Ditto (SN118) Launches Dreams API, Bringing AI Memory to Developers With TAO Payments",
-      "body": "AI agents can now use Ditto’s memory system without running through the full Ditto application. The new Dreams API gives developers access to the same…",
-      "href": "https://taodaily.io/ditto-sn118-launches-dreams-api-bringing-ai-memory-to-developers-with-tao-payments/",
-      "sn": 118
-    },
-    {
-      "when": "Dec 17",
-      "title": "Yuma Exec, Youssef El Moujahid, Unpacked How ASMR Could Reshape Bittensor’s Liquidity System",
-      "body": "Yuma’s Youssef El Moujahid explains how ASMR could help Bittensor right-size subnet liquidity, improve price discovery, and align pool depth with actual…",
-      "href": "https://taodaily.io/yuma-exec-youssef-el-moujahid-unpacked-how-asmr-could-reshape-bittensors-liquidity-system/",
-      "sn": null
-    },
-    {
-      "when": "Dec 17",
-      "title": "Trishool (SN23) Opens Access to Abliterated GLM 5.3, Bringing Private Cyber AI to Bittensor",
-      "body": "Security teams can now use an open-weight AI model for sensitive cybersecurity work without exposing their prompts, code or incident data to the service…",
-      "href": "https://taodaily.io/trishool-sn23-opens-access-to-abliterated-glm-5-3-bringing-private-cyber-ai-to-bittensor/",
-      "sn": 23
     }
   ]
 }
