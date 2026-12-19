@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-19T17:08:22Z",
+  "generated_at": "2026-12-19T22:13:00Z",
   "source": "https://taodaily.io/feed/",
   "items": [
+    {
+      "when": "Dec 19",
+      "title": "These Last Few Weeks Just Locked In Why Bittensor Wins",
+      "body": "Bittensor has spent the past few weeks making changes that strengthen its token economics while its subnets continue to deliver products, attract customers…",
+      "href": "https://taodaily.io/these-last-few-weeks-just-locked-in-why-bittensor-wins/",
+      "sn": null
+    },
+    {
+      "when": "Dec 19",
+      "title": "TAO Decouples From Bitcoin as TAO/BTC Breaks Out on the Daily",
+      "body": "Bitcoin is having a rough December. TAO is not waiting for it to recover.",
+      "href": "https://taodaily.io/tao-decouples-from-bitcoin-as-tao-btc-breaks-out-on-the-daily/",
+      "sn": null
+    },
     {
       "when": "Dec 19",
       "title": "Pierre of KubeTEE (SN90) Grilled on Confidential AI, Revenue and Rug Pull Risks",
@@ -29,20 +43,6 @@
       "body": "Bittensor is integrating Yanez (SN54)'s proof-of-human mechanism to combat Sybil attacks, verify unique participants, and enable privacy-preserving human…",
       "href": "https://taodaily.io/bittensor-to-integrate-yanez-sn54s-proof-of-human-mechanism-to-verify-unique-participants-across-subnets/",
       "sn": 54
-    },
-    {
-      "when": "Dec 18",
-      "title": "Bittensor’s 18% Liquidity Tax Explained: How the Network Burns 1,000 TAO Daily",
-      "body": "Bittensor now burns about 1,000 TAO a day. Here's a simple guide to the 18% subnet liquidity tax in Release 508 and what it means for TAO and alpha holders.",
-      "href": "https://taodaily.io/bittensors-18-liquidity-tax-explained-how-the-network-burns-1000-tao-daily/",
-      "sn": null
-    },
-    {
-      "when": "Dec 18",
-      "title": "Bittensor’s V509 Introduces New System to Reward Capital Retention and Real Subnet Usage",
-      "body": "V509 upgrade introduces a new emission system designed to reward subnets that retain TAO, generate real usage and attract long-term capital.",
-      "href": "https://taodaily.io/bittensors-v509-introduces-new-system-to-reward-capital-retention-and-real-subnet-usage/",
-      "sn": null
     }
   ]
 }
