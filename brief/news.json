@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-19T22:13:00Z",
+  "generated_at": "2026-12-20T22:28:04Z",
   "source": "https://taodaily.io/feed/",
   "items": [
+    {
+      "when": "Dec 20",
+      "title": "SN129 Wants to Make a Small AI That Can Read Any Document Page",
+      "body": "Mcrotensor is training a small, cheap AI to read any document page in full. Here's what its new contest changes.",
+      "href": "https://taodaily.io/sn129-wants-to-make-a-small-ai-that-can-read-any-page/",
+      "sn": 129
+    },
+    {
+      "when": "Dec 20",
+      "title": "Bittensor’s 509 and 600 Upgrades: What Changes and What to Expect",
+      "body": "A daily TAO burn, post-quantum blocks and the return of flow: what is already live, what is still coming, and which subnets stand to win or lose.",
+      "href": "https://taodaily.io/bittensors-509-and-600-upgrades-what-changes-and-what-to-expect/",
+      "sn": null
+    },
     {
       "when": "Dec 19",
       "title": "These Last Few Weeks Just Locked In Why Bittensor Wins",
@@ -29,20 +43,6 @@
       "body": "A model trained by a decentralised network of competing contributors has moved from 48.1% to 80.2% average accuracy across six math tests in just 25 days,…",
       "href": "https://taodaily.io/affine-sn120-releases-9b-model-trained-in-the-open-that-scores-70-on-swe-bench-verified/",
       "sn": 120
-    },
-    {
-      "when": "Dec 19",
-      "title": "Beam (SN105) Launches Beamify, Bittensor’s Hugging Face for Open AI Models and Datasets",
-      "body": "Beam (SN105) is expanding its decentralized data infrastructure with Beamify, a platform for hosting models, creating datasets, training AI models, and…",
-      "href": "https://taodaily.io/beam-sn105-launches-beamify-bittensors-hugging-face-for-open-ai-models-and-datasets/",
-      "sn": 105
-    },
-    {
-      "when": "Dec 19",
-      "title": "Bittensor to Integrate Yanez (SN54)’s Proof-of-Human Mechanism to Verify Unique Participants Across Subnets",
-      "body": "Bittensor is integrating Yanez (SN54)'s proof-of-human mechanism to combat Sybil attacks, verify unique participants, and enable privacy-preserving human…",
-      "href": "https://taodaily.io/bittensor-to-integrate-yanez-sn54s-proof-of-human-mechanism-to-verify-unique-participants-across-subnets/",
-      "sn": 54
     }
   ]
 }
