@@ -1,7 +1,28 @@
 {
-  "generated_at": "2026-12-20T22:28:04Z",
+  "generated_at": "2026-12-21T21:06:16Z",
   "source": "https://taodaily.io/feed/",
   "items": [
+    {
+      "when": "Dec 21",
+      "title": "PotaTao Crosses $21 Million in Volume as Bittensor Subnet Trading Picks Up",
+      "body": "More than 137,000 TAO has now passed through PotaTao, with its decentralised exchange recording over $21 million in trading volume and approximately 6,850…",
+      "href": "https://taodaily.io/potatao-crosses-21-million-in-volume-as-bittensor-subnet-trading-picks-up/",
+      "sn": null
+    },
+    {
+      "when": "Dec 21",
+      "title": "Testing Targon Debuts With AI Chess Bots Fighting for Survival in Its Sandboxes",
+      "body": "Targon (SN4) debuts Testing Targon with its new Sandboxes, evolving AI chess bots through five rounds of competition while running 85 games in 10 minutes…",
+      "href": "https://taodaily.io/testing-targon-debuts-with-ai-chess-bots-fighting-for-survival-in-its-sandboxes/",
+      "sn": 4
+    },
+    {
+      "when": "Dec 21",
+      "title": "Beam (SN105) Turns Gamma Referrals Into Alpha Burns With New Rewards Programme",
+      "body": "Beam (SN105) is giving its community a new reason to bring customers onto the network, with a referral programme that rewards users for driving credit…",
+      "href": "https://taodaily.io/beam-sn105-turns-gamma-referrals-into-alpha-burns-with-new-rewards-programme/",
+      "sn": 105
+    },
     {
       "when": "Dec 20",
       "title": "SN129 Wants to Make a Small AI That Can Read Any Document Page",
@@ -22,27 +43,6 @@
       "body": "Bittensor has spent the past few weeks making changes that strengthen its token economics while its subnets continue to deliver products, attract customers…",
       "href": "https://taodaily.io/these-last-few-weeks-just-locked-in-why-bittensor-wins/",
       "sn": null
-    },
-    {
-      "when": "Dec 19",
-      "title": "TAO Decouples From Bitcoin as TAO/BTC Breaks Out on the Daily",
-      "body": "Bitcoin is having a rough December. TAO is not waiting for it to recover.",
-      "href": "https://taodaily.io/tao-decouples-from-bitcoin-as-tao-btc-breaks-out-on-the-daily/",
-      "sn": null
-    },
-    {
-      "when": "Dec 19",
-      "title": "Pierre of KubeTEE (SN90) Grilled on Confidential AI, Revenue and Rug Pull Risks",
-      "body": "Pierre Manceau of KubeTEE (SN90) faces tough questions on confidential AI, revenue, mining incentives, enterprise partnerships and rug pull safeguards in a…",
-      "href": "https://taodaily.io/pierre-of-kubetee-sn90-grilled-on-confidential-ai-revenue-and-rug-pull-risks/",
-      "sn": 90
-    },
-    {
-      "when": "Dec 19",
-      "title": "Affine (SN120) Releases 9B Model Trained in the Open That Scores 70% on SWE-bench Verified",
-      "body": "A model trained by a decentralised network of competing contributors has moved from 48.1% to 80.2% average accuracy across six math tests in just 25 days,…",
-      "href": "https://taodaily.io/affine-sn120-releases-9b-model-trained-in-the-open-that-scores-70-on-swe-bench-verified/",
-      "sn": 120
     }
   ]
 }
