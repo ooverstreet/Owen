@@ -1,47 +1,47 @@
 {
-  "generated_at": "2026-12-21T21:06:16Z",
+  "generated_at": "2026-12-22T19:22:54Z",
   "source": "https://taodaily.io/feed/",
   "items": [
+    {
+      "when": "Dec 22",
+      "title": "Chutes (SN64) Hits the Home Stretch on a 63B Parallax Model Built for Macs and DGX Sparks",
+      "body": "Chutes (SN64) just confirmed it is in the final stage of pretraining a roughly 63 billion parameter Parallax model. The new run is designed to use…",
+      "href": "https://taodaily.io/chutes-sn64-hits-the-home-stretch-on-a-63b-parallax-model-built-for-macs-and-dgx-sparks/",
+      "sn": 64
+    },
+    {
+      "when": "Dec 22",
+      "title": "Const Reveals Bittensor’s Future Emissions Model, Tao Templar Breaks It Down",
+      "body": "Const outlines Bittensor's future emissions model as Tao Templar breaks down four mechanisms designed to reward capital retention, conviction, shorting…",
+      "href": "https://taodaily.io/const-reveals-bittensors-future-emissions-model-tao-templar-breaks-it-down/",
+      "sn": null
+    },
+    {
+      "when": "Dec 22",
+      "title": "Buying VVV or TAO Means Betting on Two Completely Different Versions of AI",
+      "body": "Anthropic’s decision to restrict access to certain AI pretraining research has added fresh weight to a debate about who gets to build the next generation of…",
+      "href": "https://taodaily.io/buying-vvv-or-tao-means-betting-on-two-completely-different-versions-of-ai/",
+      "sn": null
+    },
+    {
+      "when": "Dec 22",
+      "title": "Bittensor Just Rebuilt Its Official Discord for Automated, On-Chain Community Management",
+      "body": "Bittensor rebuilds its official Discord with on-chain roles, automated channels, AI moderation and a new gateway that enables subnet owners to manage…",
+      "href": "https://taodaily.io/bittensor-just-rebuilt-its-official-discord-for-automated-on-chain-community-management/",
+      "sn": null
+    },
+    {
+      "when": "Dec 21",
+      "title": "Chutes (SN64) Opens Access to Uncensored AI Models for Research",
+      "body": "Chutes (SN64) adds four uncensored AI models for red teaming, security research and safety testing, with confidential inference powered by Trusted Execution…",
+      "href": "https://taodaily.io/chutes-sn64-opens-access-to-uncensored-ai-models-for-research/",
+      "sn": 64
+    },
     {
       "when": "Dec 21",
       "title": "PotaTao Crosses $21 Million in Volume as Bittensor Subnet Trading Picks Up",
       "body": "More than 137,000 TAO has now passed through PotaTao, with its decentralised exchange recording over $21 million in trading volume and approximately 6,850…",
       "href": "https://taodaily.io/potatao-crosses-21-million-in-volume-as-bittensor-subnet-trading-picks-up/",
-      "sn": null
-    },
-    {
-      "when": "Dec 21",
-      "title": "Testing Targon Debuts With AI Chess Bots Fighting for Survival in Its Sandboxes",
-      "body": "Targon (SN4) debuts Testing Targon with its new Sandboxes, evolving AI chess bots through five rounds of competition while running 85 games in 10 minutes…",
-      "href": "https://taodaily.io/testing-targon-debuts-with-ai-chess-bots-fighting-for-survival-in-its-sandboxes/",
-      "sn": 4
-    },
-    {
-      "when": "Dec 21",
-      "title": "Beam (SN105) Turns Gamma Referrals Into Alpha Burns With New Rewards Programme",
-      "body": "Beam (SN105) is giving its community a new reason to bring customers onto the network, with a referral programme that rewards users for driving credit…",
-      "href": "https://taodaily.io/beam-sn105-turns-gamma-referrals-into-alpha-burns-with-new-rewards-programme/",
-      "sn": 105
-    },
-    {
-      "when": "Dec 20",
-      "title": "SN129 Wants to Make a Small AI That Can Read Any Document Page",
-      "body": "Mcrotensor is training a small, cheap AI to read any document page in full. Here's what its new contest changes.",
-      "href": "https://taodaily.io/sn129-wants-to-make-a-small-ai-that-can-read-any-page/",
-      "sn": 129
-    },
-    {
-      "when": "Dec 20",
-      "title": "Bittensor’s 509 and 600 Upgrades: What Changes and What to Expect",
-      "body": "A daily TAO burn, post-quantum blocks and the return of flow: what is already live, what is still coming, and which subnets stand to win or lose.",
-      "href": "https://taodaily.io/bittensors-509-and-600-upgrades-what-changes-and-what-to-expect/",
-      "sn": null
-    },
-    {
-      "when": "Dec 19",
-      "title": "These Last Few Weeks Just Locked In Why Bittensor Wins",
-      "body": "Bittensor has spent the past few weeks making changes that strengthen its token economics while its subnets continue to deliver products, attract customers…",
-      "href": "https://taodaily.io/these-last-few-weeks-just-locked-in-why-bittensor-wins/",
       "sn": null
     }
   ]
