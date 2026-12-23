@@ -1,48 +1,48 @@
 {
-  "generated_at": "2026-12-22T19:22:54Z",
+  "generated_at": "2026-12-23T19:02:54Z",
   "source": "https://taodaily.io/feed/",
   "items": [
+    {
+      "when": "Dec 23",
+      "title": "RADiant Secures SN142 Slot on Bittensor, Eyes ~$12M in Annual Revenue With Low-Cost Medical Imaging AI",
+      "body": "RADiant secures Bittensor SN142 to develop low-cost medical imaging AI, with plans to process one million studies monthly and target up to $12M in annual…",
+      "href": "https://taodaily.io/radiant-secures-sn142-slot-on-bittensor-eyes-12m-in-annual-revenue-with-low-cost-medical-imaging-ai/",
+      "sn": 142
+    },
+    {
+      "when": "Dec 23",
+      "title": "Sentios Finds 240+ Vulnerabilities as Bitsec (SN60) Audit Volume Jumps Over 400%",
+      "body": "More than 240 verified vulnerabilities across 50 codebases, including 24 critical and over 60 high-severity issues. That is the security record Sentios has…",
+      "href": "https://taodaily.io/sentios-finds-240-vulnerabilities-as-bitsec-sn60-audit-volume-jumps-over-400/",
+      "sn": 60
+    },
+    {
+      "when": "Dec 23",
+      "title": "Cascade (SN91) Puts Its Financial Forecasting Model on Ephemeris, Beating a Standard Market Baseline",
+      "body": "A 28-million-parameter model developed through a decentralised AI competition is now available to forecast financial markets, giving traders and AI agents…",
+      "href": "https://taodaily.io/cascade-sn91-puts-its-financial-forecasting-model-on-ephemeris-beating-a-standard-market-baseline/",
+      "sn": 91
+    },
+    {
+      "when": "Dec 23",
+      "title": "Score’s Rebrand to Autonomy Signals SN44’s Bet on the Future of AI Agents",
+      "body": "Score rebrands as Autonomy on SN44, expanding into autonomous AI with yuBot and Manako while introducing BotBench to evaluate agents and measure real-world…",
+      "href": "https://taodaily.io/scores-rebrand-to-autonomy-signals-sn44s-bet-on-the-future-of-ai-agents/",
+      "sn": 44
+    },
+    {
+      "when": "Dec 22",
+      "title": "Metanova Labs to Take NOVA (SN68) Beyond Competitions Towards Real-World Drug Discovery in 2027",
+      "body": "Metanova Labs is taking Bittensor’s NOVA (SN68) beyond AI competitions, bringing drug candidates into the lab and introducing new experimental drug research…",
+      "href": "https://taodaily.io/metanova-labs-to-take-nova-sn68-beyond-competitions-towards-real-world-drug-discovery-in-2027/",
+      "sn": 68
+    },
     {
       "when": "Dec 22",
       "title": "Chutes (SN64) Hits the Home Stretch on a 63B Parallax Model Built for Macs and DGX Sparks",
       "body": "Chutes (SN64) just confirmed it is in the final stage of pretraining a roughly 63 billion parameter Parallax model. The new run is designed to use…",
       "href": "https://taodaily.io/chutes-sn64-hits-the-home-stretch-on-a-63b-parallax-model-built-for-macs-and-dgx-sparks/",
       "sn": 64
-    },
-    {
-      "when": "Dec 22",
-      "title": "Const Reveals Bittensor’s Future Emissions Model, Tao Templar Breaks It Down",
-      "body": "Const outlines Bittensor's future emissions model as Tao Templar breaks down four mechanisms designed to reward capital retention, conviction, shorting…",
-      "href": "https://taodaily.io/const-reveals-bittensors-future-emissions-model-tao-templar-breaks-it-down/",
-      "sn": null
-    },
-    {
-      "when": "Dec 22",
-      "title": "Buying VVV or TAO Means Betting on Two Completely Different Versions of AI",
-      "body": "Anthropic’s decision to restrict access to certain AI pretraining research has added fresh weight to a debate about who gets to build the next generation of…",
-      "href": "https://taodaily.io/buying-vvv-or-tao-means-betting-on-two-completely-different-versions-of-ai/",
-      "sn": null
-    },
-    {
-      "when": "Dec 22",
-      "title": "Bittensor Just Rebuilt Its Official Discord for Automated, On-Chain Community Management",
-      "body": "Bittensor rebuilds its official Discord with on-chain roles, automated channels, AI moderation and a new gateway that enables subnet owners to manage…",
-      "href": "https://taodaily.io/bittensor-just-rebuilt-its-official-discord-for-automated-on-chain-community-management/",
-      "sn": null
-    },
-    {
-      "when": "Dec 21",
-      "title": "Chutes (SN64) Opens Access to Uncensored AI Models for Research",
-      "body": "Chutes (SN64) adds four uncensored AI models for red teaming, security research and safety testing, with confidential inference powered by Trusted Execution…",
-      "href": "https://taodaily.io/chutes-sn64-opens-access-to-uncensored-ai-models-for-research/",
-      "sn": 64
-    },
-    {
-      "when": "Dec 21",
-      "title": "PotaTao Crosses $21 Million in Volume as Bittensor Subnet Trading Picks Up",
-      "body": "More than 137,000 TAO has now passed through PotaTao, with its decentralised exchange recording over $21 million in trading volume and approximately 6,850…",
-      "href": "https://taodaily.io/potatao-crosses-21-million-in-volume-as-bittensor-subnet-trading-picks-up/",
-      "sn": null
     }
   ]
 }
