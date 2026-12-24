@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-24T18:48:42Z",
+  "generated_at": "2026-12-24T23:29:36Z",
   "source": "https://taodaily.io/feed/",
   "items": [
+    {
+      "when": "Dec 24",
+      "title": "What MVTRX (SN79)’s State of AI Mind Found Testing 627 AI Trading Agents Across 48.5 Billion in Traded Value",
+      "body": "MVTRX (SN79)'s State of AI Mind examines 627 AI trading agents across 384 order books, revealing their trading skill, liquidity performance and market…",
+      "href": "https://taodaily.io/what-mvtrx-sn79s-state-of-ai-mind-found-testing-627-ai-trading-agents-across-48-5-billion-in-traded-value/",
+      "sn": 79
+    },
     {
       "when": "Dec 24",
       "title": "Targon (SN4) Lets AI Agents Pay for Confidential Compute Directly On-Chain",
@@ -36,13 +43,6 @@
       "body": "More than 240 verified vulnerabilities across 50 codebases, including 24 critical and over 60 high-severity issues. That is the security record Sentios has…",
       "href": "https://taodaily.io/sentios-finds-240-vulnerabilities-as-bitsec-sn60-audit-volume-jumps-over-400/",
       "sn": 60
-    },
-    {
-      "when": "Dec 23",
-      "title": "Cascade (SN91) Puts Its Financial Forecasting Model on Ephemeris, Beating a Standard Market Baseline",
-      "body": "A 28-million-parameter model developed through a decentralised AI competition is now available to forecast financial markets, giving traders and AI agents…",
-      "href": "https://taodaily.io/cascade-sn91-puts-its-financial-forecasting-model-on-ephemeris-beating-a-standard-market-baseline/",
-      "sn": 91
     }
   ]
 }
