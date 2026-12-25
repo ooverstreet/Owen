@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-24T23:29:36Z",
+  "generated_at": "2026-12-25T23:27:01Z",
   "source": "https://taodaily.io/feed/",
   "items": [
+    {
+      "when": "Dec 25",
+      "title": "Sybil Is Back, With Dozens of Open Models Behind One Key",
+      "body": "Manifold Labs has relaunched Sybil, giving users 30+ open-weight AI models through one key. Here's how it works, what it costs and how Bittensor helped.",
+      "href": "https://taodaily.io/sybil-is-back-with-dozens-of-open-models-behind-one-key/",
+      "sn": null
+    },
     {
       "when": "Dec 24",
       "title": "What MVTRX (SN79)’s State of AI Mind Found Testing 627 AI Trading Agents Across 48.5 Billion in Traded Value",
@@ -36,13 +43,6 @@
       "body": "RADiant secures Bittensor SN142 to develop low-cost medical imaging AI, with plans to process one million studies monthly and target up to $12M in annual…",
       "href": "https://taodaily.io/radiant-secures-sn142-slot-on-bittensor-eyes-12m-in-annual-revenue-with-low-cost-medical-imaging-ai/",
       "sn": 142
-    },
-    {
-      "when": "Dec 23",
-      "title": "Sentios Finds 240+ Vulnerabilities as Bitsec (SN60) Audit Volume Jumps Over 400%",
-      "body": "More than 240 verified vulnerabilities across 50 codebases, including 24 critical and over 60 high-severity issues. That is the security record Sentios has…",
-      "href": "https://taodaily.io/sentios-finds-240-vulnerabilities-as-bitsec-sn60-audit-volume-jumps-over-400/",
-      "sn": 60
     }
   ]
 }
