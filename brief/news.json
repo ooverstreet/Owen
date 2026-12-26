@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-12-25T23:27:01Z",
+  "generated_at": "2026-12-26T17:41:57Z",
   "source": "https://taodaily.io/feed/",
   "items": [
+    {
+      "when": "Dec 26",
+      "title": "James Altucher Says the AI Trade Is Just Getting Started, and TAO Is “Super Cheap”",
+      "body": "James Altucher expects Fed rate cuts in 2027, says AI is nothing like the dot-com bubble, and explains why he thinks TAO is super cheap.",
+      "href": "https://taodaily.io/james-altucher-says-the-ai-trade-is-just-getting-started-and-tao-is-super-cheap/",
+      "sn": null
+    },
+    {
+      "when": "Dec 26",
+      "title": "AskLinus VDC: The Tech Behind AI’s Nonstop Poker and Chess Battles",
+      "body": "AI models are playing poker and chess around the clock. Meet AskLinus VDC, the Bittensor-powered tech behind the games, and see how you can use it too.",
+      "href": "https://taodaily.io/asklinus-vdc-the-tech-behind-ais-nonstop-poker-and-chess-battles/",
+      "sn": null
+    },
+    {
+      "when": "Dec 26",
+      "title": "Elon Musk replied to a Bittensor engineer’s research",
+      "body": "Hubert Korzeniewski of Teutonic (SN3) shared his lab notes on Christmas Day. About six hours later, Elon Musk was in the replies talking about the science.",
+      "href": "https://taodaily.io/elon-musk-replied-to-a-bittensor-engineers-research/",
+      "sn": 3
+    },
+    {
+      "when": "Dec 25",
+      "title": "Bankless Asked If Crypto Can Own Intelligence. Two Bittensor Subnets Are Already Working on It",
+      "body": "Bankless spotlighted two Bittensor subnets. One trained a 30B AI model on spare chips, the other paid strangers to make a small model smarter.",
+      "href": "https://taodaily.io/bankless-asked-if-crypto-can-own-intelligence-two-bittensor-subnets-are-already-working-on-it/",
+      "sn": null
+    },
     {
       "when": "Dec 25",
       "title": "Sybil Is Back, With Dozens of Open Models Behind One Key",
@@ -15,34 +43,6 @@
       "body": "MVTRX (SN79)'s State of AI Mind examines 627 AI trading agents across 384 order books, revealing their trading skill, liquidity performance and market…",
       "href": "https://taodaily.io/what-mvtrx-sn79s-state-of-ai-mind-found-testing-627-ai-trading-agents-across-48-5-billion-in-traded-value/",
       "sn": 79
-    },
-    {
-      "when": "Dec 24",
-      "title": "Targon (SN4) Lets AI Agents Pay for Confidential Compute Directly On-Chain",
-      "body": "AI agents can now rent confidential computing power on Targon (SN4) without needing a human to create an account, enter payment details or manage a login.…",
-      "href": "https://taodaily.io/targon-sn4-lets-ai-agents-pay-for-confidential-compute-directly-on-chain/",
-      "sn": 4
-    },
-    {
-      "when": "Dec 24",
-      "title": "Desearch (SN22) Shifts Rewards From More Pages to Better Answers After 3.3 Billion URL Crawl",
-      "body": "Desearch (SN22) has indexed billions of web pages, but its next challenge is no longer finding more of the internet. It is making sure users get the right…",
-      "href": "https://taodaily.io/desearch-sn22-shifts-rewards-from-more-pages-to-better-answers-after-3-3-billion-url-crawl/",
-      "sn": 22
-    },
-    {
-      "when": "Dec 24",
-      "title": "Inside Bittensor’s 2026 Transformation: What Worked, What Failed and What’s Next",
-      "body": "Bittensor's 2026 transformation brought major changes to TAO emissions, subnet incentives and security, setting the stage for governance decentralisation…",
-      "href": "https://taodaily.io/inside-bittensors-2026-transformation-what-worked-what-failed-and-whats-next/",
-      "sn": null
-    },
-    {
-      "when": "Dec 23",
-      "title": "RADiant Secures SN142 Slot on Bittensor, Eyes ~$12M in Annual Revenue With Low-Cost Medical Imaging AI",
-      "body": "RADiant secures Bittensor SN142 to develop low-cost medical imaging AI, with plans to process one million studies monthly and target up to $12M in annual…",
-      "href": "https://taodaily.io/radiant-secures-sn142-slot-on-bittensor-eyes-12m-in-annual-revenue-with-low-cost-medical-imaging-ai/",
-      "sn": 142
     }
   ]
 }
