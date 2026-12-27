@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-26T17:41:57Z",
+  "generated_at": "2026-12-27T22:54:26Z",
   "source": "https://taodaily.io/feed/",
   "items": [
+    {
+      "when": "Dec 27",
+      "title": "This Professor Put REAX Up Against Google and Salesforce. Bittensor Won",
+      "body": "REAX 1.5, built largely from the work of Bittensor miners, beat Salesforce and Google in a professor's AI test. Only GPT-6.1 Terra scored higher.",
+      "href": "https://taodaily.io/bittensors-reax-1-5-beats-every-specialised-decision-model-in-a-concordia-professors-test/",
+      "sn": null
+    },
     {
       "when": "Dec 26",
       "title": "James Altucher Says the AI Trade Is Just Getting Started, and TAO Is “Super Cheap”",
@@ -36,13 +43,6 @@
       "body": "Manifold Labs has relaunched Sybil, giving users 30+ open-weight AI models through one key. Here's how it works, what it costs and how Bittensor helped.",
       "href": "https://taodaily.io/sybil-is-back-with-dozens-of-open-models-behind-one-key/",
       "sn": null
-    },
-    {
-      "when": "Dec 24",
-      "title": "What MVTRX (SN79)’s State of AI Mind Found Testing 627 AI Trading Agents Across 48.5 Billion in Traded Value",
-      "body": "MVTRX (SN79)'s State of AI Mind examines 627 AI trading agents across 384 order books, revealing their trading skill, liquidity performance and market…",
-      "href": "https://taodaily.io/what-mvtrx-sn79s-state-of-ai-mind-found-testing-627-ai-trading-agents-across-48-5-billion-in-traded-value/",
-      "sn": 79
     }
   ]
 }
