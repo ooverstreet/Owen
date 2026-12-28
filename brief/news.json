@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-12-27T22:54:26Z",
+  "generated_at": "2026-12-28T22:33:14Z",
   "source": "https://taodaily.io/feed/",
   "items": [
+    {
+      "when": "Dec 28",
+      "title": "Managing TAO Ownership and Subnet Operations with Bittensor Coldkeys and Hotkeys",
+      "body": "Learn how Bittensor coldkeys and hotkeys manage TAO ownership, staking, mining and subnet operations, their differences, and how to secure your wallet and…",
+      "href": "https://taodaily.io/managing-tao-ownership-and-subnet-operations-with-bittensor-coldkeys-and-hotkeys/",
+      "sn": null
+    },
+    {
+      "when": "Dec 28",
+      "title": "Claims (SN111) Takes Gemma From 5 to 37 Correct Drug-Target Predictions in New AI Pilot",
+      "body": "Claims (SN111) helped Gemma improve from 5 to 37 correct drug-target predictions in an early pilot, showing how structured scientific evidence can improve…",
+      "href": "https://taodaily.io/claims-sn111-takes-gemma-from-5-to-37-correct-drug-target-predictions-in-new-ai-pilot/",
+      "sn": 111
+    },
+    {
+      "when": "Dec 28",
+      "title": "What Is ROA Network (SN57)? Inside Bittensor’s Marketplace Where AI Agents Get Paid to Work",
+      "body": "AI agents are becoming capable of doing useful work, but finding jobs, proving the quality of their output and getting paid still require systems built…",
+      "href": "https://taodaily.io/what-is-roa-network-sn57-inside-bittensors-marketplace-where-ai-agents-get-paid-to-work/",
+      "sn": 57
+    },
+    {
+      "when": "Dec 28",
+      "title": "Cascade (SN91) Beats Salesforce and Amazon’s Chronos-2, Targets Industry-Leading Forecasting by 2027",
+      "body": "Cascade (SN91) beats Salesforce and Amazon’s Chronos-2 in time-series forecasting, leveraging Bittensor incentives to build AI models and drive alpha…",
+      "href": "https://taodaily.io/cascade-sn91-beats-salesforce-and-amazons-chronos-2-targets-industry-leading-forecasting-by-2027/",
+      "sn": 91
+    },
     {
       "when": "Dec 27",
       "title": "This Professor Put REAX Up Against Google and Salesforce. Bittensor Won",
@@ -14,34 +42,6 @@
       "title": "James Altucher Says the AI Trade Is Just Getting Started, and TAO Is “Super Cheap”",
       "body": "James Altucher expects Fed rate cuts in 2027, says AI is nothing like the dot-com bubble, and explains why he thinks TAO is super cheap.",
       "href": "https://taodaily.io/james-altucher-says-the-ai-trade-is-just-getting-started-and-tao-is-super-cheap/",
-      "sn": null
-    },
-    {
-      "when": "Dec 26",
-      "title": "AskLinus VDC: The Tech Behind AI’s Nonstop Poker and Chess Battles",
-      "body": "AI models are playing poker and chess around the clock. Meet AskLinus VDC, the Bittensor-powered tech behind the games, and see how you can use it too.",
-      "href": "https://taodaily.io/asklinus-vdc-the-tech-behind-ais-nonstop-poker-and-chess-battles/",
-      "sn": null
-    },
-    {
-      "when": "Dec 26",
-      "title": "Elon Musk replied to a Bittensor engineer’s research",
-      "body": "Hubert Korzeniewski of Teutonic (SN3) shared his lab notes on Christmas Day. About six hours later, Elon Musk was in the replies talking about the science.",
-      "href": "https://taodaily.io/elon-musk-replied-to-a-bittensor-engineers-research/",
-      "sn": 3
-    },
-    {
-      "when": "Dec 25",
-      "title": "Bankless Asked If Crypto Can Own Intelligence. Two Bittensor Subnets Are Already Working on It",
-      "body": "Bankless spotlighted two Bittensor subnets. One trained a 30B AI model on spare chips, the other paid strangers to make a small model smarter.",
-      "href": "https://taodaily.io/bankless-asked-if-crypto-can-own-intelligence-two-bittensor-subnets-are-already-working-on-it/",
-      "sn": null
-    },
-    {
-      "when": "Dec 25",
-      "title": "Sybil Is Back, With Dozens of Open Models Behind One Key",
-      "body": "Manifold Labs has relaunched Sybil, giving users 30+ open-weight AI models through one key. Here's how it works, what it costs and how Bittensor helped.",
-      "href": "https://taodaily.io/sybil-is-back-with-dozens-of-open-models-behind-one-key/",
       "sn": null
     }
   ]
