@@ -1,48 +1,48 @@
 {
-  "generated_at": "2026-12-29T20:01:14Z",
+  "generated_at": "2026-12-30T23:43:51Z",
   "source": "https://taodaily.io/feed/",
   "items": [
     {
-      "when": "Dec 29",
-      "title": "Why Gamma Might Be Bittensor’s Most Underrated Feature",
-      "body": "Gamma does more than track Bittensor subnet demand. Discover how it rewards economic activity and enables accountless access to decentralised services for…",
-      "href": "https://taodaily.io/why-gamma-might-be-bittensors-most-underrated-feature/",
+      "when": "Dec 30",
+      "title": "Like Hyperliquid, But for Training AI: How Affine (SN120) Turned Miner Competition Into $4M and Smarter LLMs",
+      "body": "Affine (SN120) adapts Hyperliquid's incentive model to decentralized AI, reportedly generating $4M in revenue while improving LLM performance by 13.8 points…",
+      "href": "https://taodaily.io/like-hyperliquid-but-for-training-ai-how-affine-sn120-turned-miner-competition-into-4m-and-smarter-llms/",
+      "sn": 120
+    },
+    {
+      "when": "Dec 30",
+      "title": "Finding Where Beam (SN105) Fits in the Changing AI Infrastructure Landscape",
+      "body": "Beam (SN105) is expanding beyond decentralised data transfers with Beam Rooms, Tunnels, and Beamify, connecting distributed infrastructure, applications,…",
+      "href": "https://taodaily.io/finding-where-beam-sn105-fits-in-the-changing-ai-infrastructure-landscape/",
+      "sn": 105
+    },
+    {
+      "when": "Dec 30",
+      "title": "DaniLabs (SN2) Races Past 5.8 Billion Tokens as DANI’s AI Inference Network Accelerates",
+      "body": "DaniLabs (SN2) has gone from one billion measured tokens to nearly six billion in roughly two weeks, giving its AI inference network one of its clearest…",
+      "href": "https://taodaily.io/danilabs-sn2-races-past-5-8-billion-tokens-as-danis-ai-inference-network-accelerates/",
+      "sn": 2
+    },
+    {
+      "when": "Dec 30",
+      "title": "Const Responds to Bittensor Exploit: Vulnerability Patched, Recovered Funds Returning, and a Path to Restitution",
+      "body": "The Bittensor co-founder says the bug has been patched and about 91,000 TAO has been recovered, with the chain set to reopen at 12:49 UTC today.",
+      "href": "https://taodaily.io/const-responds-to-bittensor-exploit-vulnerability-patched-recovered-funds-returning-and-a-path-to-restitution/",
       "sn": null
     },
     {
-      "when": "Dec 29",
-      "title": "Taostats Turns Bittensor’s Explorer Into a Full Network Toolkit in 2026 and Asks Users What Comes Next",
-      "body": "Bittensor users can now track the network, manage their wallets, move assets across chains, build custom dashboards and receive alerts from one platform.…",
-      "href": "https://taodaily.io/taostats-turns-bittensors-explorer-into-a-full-network-toolkit-in-2026-and-asks-users-what-comes-next/",
+      "when": "Dec 30",
+      "title": "New Bittensor Runtime Upgrades Fortify Coldkey Security and Cap Subnet Rewards",
+      "body": "Bittensor runtime upgrades v604 and v605 tighten account security with coldkey swap approvals, introduce gamma burn accounting, and let root cap individual…",
+      "href": "https://taodaily.io/new-bittensor-runtime-upgrades-fortify-coldkey-security-and-cap-subnet-rewards/",
       "sn": null
     },
     {
-      "when": "Dec 29",
-      "title": "Trishool (SN23) Strips Back GLM-5.4’s Refusals, Undercuts Official Pricing by 30%",
-      "body": "Trishool (SN23) launches an uncensored GLM-5.4 model on confidential compute, offering verifiable privacy, reduced AI restrictions, and API access at 30%…",
-      "href": "https://taodaily.io/trishool-sn23-strips-back-glm-5-4s-refusals-undercuts-official-pricing-by-30/",
-      "sn": 23
-    },
-    {
-      "when": "Dec 29",
-      "title": "Inside Cascade (SN91)’s Underrated Research Efforts in Merging Bittensor’s Time-Series Models With Autonomous Agents",
-      "body": "Cascade (SN91) is combining Bittensor's time-series foundation models with autonomous AI agents to advance forecasting, market analysis, and automated…",
-      "href": "https://taodaily.io/inside-cascade-sn91s-underrated-research-efforts-in-merging-bittensors-time-series-models-with-autonomous-agents/",
-      "sn": 91
-    },
-    {
-      "when": "Dec 29",
-      "title": "How Nullbox Built a Private, No-KYC Gateway to the Bittensor Ecosystem",
-      "body": "Nullbox connects Bittensor subnets through a private, no-KYC platform offering confidential AI, market analytics, encrypted communication, developer tools,…",
-      "href": "https://taodaily.io/how-nullbox-built-a-private-no-kyc-gateway-to-the-bittensor-ecosystem/",
-      "sn": null
-    },
-    {
-      "when": "Dec 28",
-      "title": "Managing TAO Ownership and Subnet Operations with Bittensor Coldkeys and Hotkeys",
-      "body": "Learn how Bittensor coldkeys and hotkeys manage TAO ownership, staking, mining and subnet operations, their differences, and how to secure your wallet and…",
-      "href": "https://taodaily.io/managing-tao-ownership-and-subnet-operations-with-bittensor-coldkeys-and-hotkeys/",
-      "sn": null
+      "when": "Dec 30",
+      "title": "Optia (SN47) Rebrands as Fuse, Bringing Bittensor-Powered AI to Everyday Users",
+      "body": "Bittensor’s Subnet 47 is taking a new direction. Optia, which previously helped businesses track how often AI models recommended their products, has…",
+      "href": "https://taodaily.io/optia-sn47-rebrands-as-fuse-bringing-bittensor-powered-ai-to-everyday-users/",
+      "sn": 47
     }
   ]
 }
