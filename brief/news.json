@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-30T23:43:51Z",
+  "generated_at": "2026-12-31T19:54:35Z",
   "source": "https://taodaily.io/feed/",
   "items": [
+    {
+      "when": "Dec 31",
+      "title": "Zils Takes #1 on the Decision Index With a Model Built With Bittensor Miners",
+      "body": "Zils' Zeppelin v1, a decision model built with Bittensor miners on Subnet 127, now shares the #1 spot on the Decision Index.",
+      "href": "https://taodaily.io/zils-takes-1-on-the-decision-index-with-a-model-built-with-bittensor-miners/",
+      "sn": null
+    },
+    {
+      "when": "Dec 31",
+      "title": "How to Profit from Trading Bittensor Subnets, Even During a Market Crash",
+      "body": "Learn how to trade Bittensor subnets profitably using market momentum, revenue, inflation, whale activity and trading volume to spot opportunities, even…",
+      "href": "https://taodaily.io/how-to-profit-from-trading-bittensor-subnets-even-during-a-market-crash/",
+      "sn": null
+    },
     {
       "when": "Dec 30",
       "title": "Like Hyperliquid, But for Training AI: How Affine (SN120) Turned Miner Competition Into $4M and Smarter LLMs",
@@ -29,20 +43,6 @@
       "body": "The Bittensor co-founder says the bug has been patched and about 91,000 TAO has been recovered, with the chain set to reopen at 12:49 UTC today.",
       "href": "https://taodaily.io/const-responds-to-bittensor-exploit-vulnerability-patched-recovered-funds-returning-and-a-path-to-restitution/",
       "sn": null
-    },
-    {
-      "when": "Dec 30",
-      "title": "New Bittensor Runtime Upgrades Fortify Coldkey Security and Cap Subnet Rewards",
-      "body": "Bittensor runtime upgrades v604 and v605 tighten account security with coldkey swap approvals, introduce gamma burn accounting, and let root cap individual…",
-      "href": "https://taodaily.io/new-bittensor-runtime-upgrades-fortify-coldkey-security-and-cap-subnet-rewards/",
-      "sn": null
-    },
-    {
-      "when": "Dec 30",
-      "title": "Optia (SN47) Rebrands as Fuse, Bringing Bittensor-Powered AI to Everyday Users",
-      "body": "Bittensor’s Subnet 47 is taking a new direction. Optia, which previously helped businesses track how often AI models recommended their products, has…",
-      "href": "https://taodaily.io/optia-sn47-rebrands-as-fuse-bringing-bittensor-powered-ai-to-everyday-users/",
-      "sn": 47
     }
   ]
 }
