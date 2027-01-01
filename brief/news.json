@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-12-31T19:54:35Z",
+  "generated_at": "2027-01-01T19:55:35Z",
   "source": "https://taodaily.io/feed/",
   "items": [
+    {
+      "when": "Jan 1",
+      "title": "Const Puts Up Two-Thirds of His Net Worth and Refuses to Mint New TAO After the Exploit",
+      "body": "On the New Year’s Eve edition of Novelty Search, Bittensor’s co-founder explained who is paying for the hack, what he got wrong, and what he plans for 2027.",
+      "href": "https://taodaily.io/const-puts-up-two-thirds-of-his-net-worth-and-refuses-to-mint-new-tao-after-the-exploit/",
+      "sn": null
+    },
+    {
+      "when": "Jan 1",
+      "title": "NOVA (SN68) Puts 500 $NOVA Up for Grabs in AI Drug Discovery Competition",
+      "body": "NOVA (SN68) offers 500 $NOVA in its OpenDDE Competition, challenging developers and AI agents to accelerate protein–ligand predictions and advance AI drug…",
+      "href": "https://taodaily.io/nova-sn68-puts-500-nova-up-for-grabs-in-ai-drug-discovery-competition/",
+      "sn": 68
+    },
+    {
+      "when": "Dec 31",
+      "title": "See What’s New in TAO Tensor Law’s Sleek Interface Makeover",
+      "body": "Explore TAO Tensor Law's new interface, featuring dark mode, improved chart controls, high-resolution screenshots and a distance from trend display for…",
+      "href": "https://taodaily.io/see-whats-new-in-tao-tensor-laws-sleek-interface-makeover/",
+      "sn": null
+    },
+    {
+      "when": "Dec 31",
+      "title": "Post Mortem: The December 30 Bittensor Exploit",
+      "body": "How an attacker used forged proofs to drain 229,156 TAO from five Bittensor accounts on December 30, and how the network was halted and restored.",
+      "href": "https://taodaily.io/post-mortem-the-december-30-bittensor-exploit/",
+      "sn": null
+    },
     {
       "when": "Dec 31",
       "title": "Zils Takes #1 on the Decision Index With a Model Built With Bittensor Miners",
@@ -14,34 +42,6 @@
       "title": "How to Profit from Trading Bittensor Subnets, Even During a Market Crash",
       "body": "Learn how to trade Bittensor subnets profitably using market momentum, revenue, inflation, whale activity and trading volume to spot opportunities, even…",
       "href": "https://taodaily.io/how-to-profit-from-trading-bittensor-subnets-even-during-a-market-crash/",
-      "sn": null
-    },
-    {
-      "when": "Dec 30",
-      "title": "Like Hyperliquid, But for Training AI: How Affine (SN120) Turned Miner Competition Into $4M and Smarter LLMs",
-      "body": "Affine (SN120) adapts Hyperliquid's incentive model to decentralized AI, reportedly generating $4M in revenue while improving LLM performance by 13.8 points…",
-      "href": "https://taodaily.io/like-hyperliquid-but-for-training-ai-how-affine-sn120-turned-miner-competition-into-4m-and-smarter-llms/",
-      "sn": 120
-    },
-    {
-      "when": "Dec 30",
-      "title": "Finding Where Beam (SN105) Fits in the Changing AI Infrastructure Landscape",
-      "body": "Beam (SN105) is expanding beyond decentralised data transfers with Beam Rooms, Tunnels, and Beamify, connecting distributed infrastructure, applications,…",
-      "href": "https://taodaily.io/finding-where-beam-sn105-fits-in-the-changing-ai-infrastructure-landscape/",
-      "sn": 105
-    },
-    {
-      "when": "Dec 30",
-      "title": "DaniLabs (SN2) Races Past 5.8 Billion Tokens as DANI’s AI Inference Network Accelerates",
-      "body": "DaniLabs (SN2) has gone from one billion measured tokens to nearly six billion in roughly two weeks, giving its AI inference network one of its clearest…",
-      "href": "https://taodaily.io/danilabs-sn2-races-past-5-8-billion-tokens-as-danis-ai-inference-network-accelerates/",
-      "sn": 2
-    },
-    {
-      "when": "Dec 30",
-      "title": "Const Responds to Bittensor Exploit: Vulnerability Patched, Recovered Funds Returning, and a Path to Restitution",
-      "body": "The Bittensor co-founder says the bug has been patched and about 91,000 TAO has been recovered, with the chain set to reopen at 12:49 UTC today.",
-      "href": "https://taodaily.io/const-responds-to-bittensor-exploit-vulnerability-patched-recovered-funds-returning-and-a-path-to-restitution/",
       "sn": null
     }
   ]
