@@ -1,7 +1,28 @@
 {
-  "generated_at": "2027-01-01T19:55:35Z",
+  "generated_at": "2027-01-02T18:28:13Z",
   "source": "https://taodaily.io/feed/",
   "items": [
+    {
+      "when": "Jan 2",
+      "title": "Inside Leadpoet Labs’ Poet-1, an Open-Weights AI Sales Intelligence Model on SN71",
+      "body": "Explore Poet-1, Leadpoet Labs’ open-weights AI sales model on Leadpoet (SN71), and its specialized training for prospect research, buyer qualification, and…",
+      "href": "https://taodaily.io/inside-leadpoet-labs-poet-1-an-open-weights-ai-sales-intelligence-model-on-sn71/",
+      "sn": 71
+    },
+    {
+      "when": "Jan 2",
+      "title": "Alibaba Cloud Is Promoting Its AI Platform With Chutes’ Numbers",
+      "body": "Alibaba Cloud is now pointing to a Bittensor subnet’s usage to promote its own AI platform.",
+      "href": "https://taodaily.io/alibaba-cloud-is-promoting-its-ai-platform-with-chutes-numbers/",
+      "sn": null
+    },
+    {
+      "when": "Jan 1",
+      "title": "How Vanta (SN8)’s $85k Conviction Vault Made $312.50 in Profit While Bitcoin Fell 17.3%",
+      "body": "Vanta (SN8)’s $85k Net Exposure Vault generated $312.50 in trading gains and $179.73 net profit as Bitcoin fell 17.3%, using collective trader positioning…",
+      "href": "https://taodaily.io/how-vanta-sn8s-85k-conviction-vault-made-312-50-in-profit-while-bitcoin-fell-17-3/",
+      "sn": 8
+    },
     {
       "when": "Jan 1",
       "title": "Const Puts Up Two-Thirds of His Net Worth and Refuses to Mint New TAO After the Exploit",
@@ -21,27 +42,6 @@
       "title": "See What’s New in TAO Tensor Law’s Sleek Interface Makeover",
       "body": "Explore TAO Tensor Law's new interface, featuring dark mode, improved chart controls, high-resolution screenshots and a distance from trend display for…",
       "href": "https://taodaily.io/see-whats-new-in-tao-tensor-laws-sleek-interface-makeover/",
-      "sn": null
-    },
-    {
-      "when": "Dec 31",
-      "title": "Post Mortem: The December 30 Bittensor Exploit",
-      "body": "How an attacker used forged proofs to drain 229,156 TAO from five Bittensor accounts on December 30, and how the network was halted and restored.",
-      "href": "https://taodaily.io/post-mortem-the-december-30-bittensor-exploit/",
-      "sn": null
-    },
-    {
-      "when": "Dec 31",
-      "title": "Zils Takes #1 on the Decision Index With a Model Built With Bittensor Miners",
-      "body": "Zils' Zeppelin v1, a decision model built with Bittensor miners on Subnet 127, now shares the #1 spot on the Decision Index.",
-      "href": "https://taodaily.io/zils-takes-1-on-the-decision-index-with-a-model-built-with-bittensor-miners/",
-      "sn": null
-    },
-    {
-      "when": "Dec 31",
-      "title": "How to Profit from Trading Bittensor Subnets, Even During a Market Crash",
-      "body": "Learn how to trade Bittensor subnets profitably using market momentum, revenue, inflation, whale activity and trading volume to spot opportunities, even…",
-      "href": "https://taodaily.io/how-to-profit-from-trading-bittensor-subnets-even-during-a-market-crash/",
       "sn": null
     }
   ]
